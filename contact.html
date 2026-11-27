@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact ZULEX for questions, visit information and private occasion enquiries.">
+  <title>Contact — ZULEX</title>
+  <link rel="icon" type="image/png" href="Favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/preloader.css">
+  <script src="js/preloader.js"></script>
+</head>
+<body class="contact-page">
+  <div class="zulex-preloader" id="zulex-preloader" role="status" aria-live="polite" aria-label="Loading ZULEX website">
+    <div class="zulex-preloader-content">
+      <img class="zulex-preloader-logo" src="images/zulex-preloader.png" width="1152" height="768" fetchpriority="high" alt="ZULEX logo with WELCOME TO ZULEX lettering">
+      <span class="zulex-preloader-progress" aria-hidden="true"></span>
+    </div>
+  </div>
+  <header class="site-header" id="siteHeader">
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="ZULEX Club &amp; Lounge home">
+        <span>ZULEX</span>
+        <small>LOUNGE</small>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="experiences.html">Experiences</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+      <a class="nav-reserve" href="menu.html#reservation">Reserve a Table</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="events.html">Events</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <a class="button button-gold" href="menu.html#reservation">Reserve a Table</a>
+  </div>
+
+  <main>
+    <section class="contact-hero" aria-labelledby="contact-title">
+      <div class="contact-hero-image" role="img" aria-label="Daytime exterior of ZULEX Lounge &amp; Club"></div>
+      <div class="contact-hero-overlay"></div>
+      <div class="contact-hero-copy">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h1 id="contact-title">Contact ZULEX</h1>
+        <p>We would love to hear from you. Whether you have a question, need assistance, or want to plan something special, our team is here to help.</p>
+      </div>
+      <a class="contact-scroll-cue" href="#contact-form"><span>START A CONVERSATION</span><i></i></a>
+    </section>
+
+    <section class="contact-main-section section" id="contact-form">
+      <div class="container">
+        <div class="contact-main-grid">
+          <div class="contact-form-column reveal">
+            <p class="section-kicker">WE'RE HERE TO HELP</p>
+            <h2>Let's start a conversation.</h2>
+            <p class="contact-form-intro">Have a question or an idea? Send us a message and our team will get back to you.</p>
+            <form class="noir-contact-form" id="contactForm" novalidate>
+              <div class="contact-field">
+                <label for="contactName">Full name <span aria-hidden="true">*</span></label>
+                <input id="contactName" name="name" type="text" autocomplete="name" placeholder="Your name" required aria-describedby="contactNameError">
+                <p class="field-error" id="contactNameError"></p>
+              </div>
+              <div class="contact-field">
+                <label for="contactEmail">Email address <span aria-hidden="true">*</span></label>
+                <input id="contactEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="contactEmailError">
+                <p class="field-error" id="contactEmailError"></p>
+              </div>
+              <div class="contact-field">
+                <label for="contactPhone">Phone number <span class="optional-label">(optional)</span></label>
+                <input id="contactPhone" name="phone" type="tel" autocomplete="tel" placeholder="Your phone number" aria-describedby="contactPhoneError">
+                <p class="field-error" id="contactPhoneError"></p>
+              </div>
+              <div class="contact-field">
+                <label for="contactSubject">Subject <span aria-hidden="true">*</span></label>
+                <input id="contactSubject" name="subject" type="text" placeholder="How can we help?" required aria-describedby="contactSubjectError">
+                <p class="field-error" id="contactSubjectError"></p>
+              </div>
+              <div class="contact-field contact-message-field">
+                <label for="contactMessage">Message <span aria-hidden="true">*</span></label>
+                <textarea id="contactMessage" name="message" rows="5" placeholder="Tell us a little more..." required aria-describedby="contactMessageError"></textarea>
+                <p class="field-error" id="contactMessageError"></p>
+              </div>
+              <div class="contact-submit-row">
+                <button class="button button-dark" type="submit">Submit Message <span aria-hidden="true">→</span></button>
+                <p class="contact-form-note">This opens WhatsApp with a prefilled message. It is sent only if you press Send in WhatsApp.</p>
+              </div>
+              <p class="contact-form-status" id="contactFormStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <aside class="contact-info-panel reveal" aria-labelledby="contact-info-title">
+            <p class="section-kicker">A NOTE, A VISIT, A HELLO</p>
+            <h2 id="contact-info-title">We'd love to hear from you.</h2>
+            <p class="contact-info-lead">Visit us at God's Own Plaza, DLA Road, Asaba, Delta State, Nigeria. Call, email or message us on WhatsApp.</p>
+            <div class="contact-info-list">
+              <div class="contact-info-item">
+                <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M25 13c0 7-9 16-9 16S7 20 7 13a9 9 0 1 1 18 0Z"></path><circle cx="16" cy="13" r="3"></circle></svg></span>
+                <div><h3>Our location</h3><p><a href="https://www.google.com/maps/search/?api=1&amp;query=God%27s+Own+Plaza%2C+DLA+Road%2C+Asaba%2C+Delta+State%2C+Nigeria" target="_blank" rel="noopener noreferrer">God's Own Plaza, DLA Road, Asaba, Delta State, Nigeria</a></p></div>
+              </div>
+              <div class="contact-info-item">
+                <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 5h4l2 6-3 2c1.5 3 4 5.5 7 7l2-3 6 2v4c0 2-2 4-4 4C13 26 6 19 5 9c0-2 2-4 4-4Z"></path></svg></span>
+                <div><h3>Business phone</h3><p><a href="tel:+2349048500783">09048500783</a></p></div>
+              </div>
+              <div class="contact-info-item">
+                <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="4" y="7" width="24" height="18" rx="1"></rect><path d="m5 9 11 9L27 9"></path></svg></span>
+                <div><h3>Email address</h3><p><a href="mailto:ugochukwudivine370@gmail.com">ugochukwudivine370@gmail.com</a></p></div>
+              </div>
+              <div class="contact-info-item">
+                <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 27s-9-5-9-12a9 9 0 0 1 18 0c0 7-9 12-9 12Z"></path><path d="M12 15h8m-8 4h6"></path></svg></span>
+                <div><h3>WhatsApp the CEO</h3><p><a href="https://wa.me/2348168987289" target="_blank" rel="noopener noreferrer">+234 816 898 7289</a></p></div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-cards-section">
+      <div class="container">
+        <header class="contact-section-heading reveal">
+          <p class="section-kicker">THE DETAILS, WHEN YOU NEED THEM</p>
+          <h2>Here to make it easy.</h2>
+        </header>
+        <div class="contact-card-grid">
+          <article class="contact-card reveal">
+            <span class="contact-card-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M31 17c0 9-11 20-11 20S9 26 9 17a11 11 0 1 1 22 0Z"></path><circle cx="20" cy="17" r="4"></circle></svg></span>
+            <p class="section-kicker">COME BY</p><h3>Visit us</h3><p><a href="https://www.google.com/maps/search/?api=1&amp;query=God%27s+Own+Plaza%2C+DLA+Road%2C+Asaba%2C+Delta+State%2C+Nigeria" target="_blank" rel="noopener noreferrer">God's Own Plaza, DLA Road, Asaba, Delta State, Nigeria</a></p>
+          </article>
+          <article class="contact-card reveal">
+            <span class="contact-card-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M12 6h5l3 8-4 3c2 4 5 7 9 9l3-4 8 3v5c0 3-2 5-5 5C18 33 7 22 6 11c0-3 3-5 6-5Z"></path></svg></span>
+            <p class="section-kicker">LET'S TALK</p><h3>Call us</h3><p><a href="tel:+2349048500783">09048500783</a></p>
+          </article>
+          <article class="contact-card reveal">
+            <span class="contact-card-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="5" y="9" width="30" height="22" rx="1"></rect><path d="m6 11 14 11 14-11"></path></svg></span>
+            <p class="section-kicker">SEND A NOTE</p><h3>Email us</h3><p><a href="mailto:ugochukwudivine370@gmail.com">ugochukwudivine370@gmail.com</a></p>
+          </article>
+          <article class="contact-card reveal">
+            <span class="contact-card-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14"></circle><path d="M20 11v9l7 4"></path></svg></span>
+            <p class="section-kicker">MESSAGE US</p><h3>WhatsApp</h3><p><a href="https://wa.me/2348168987289" target="_blank" rel="noopener noreferrer">Message the CEO</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-map-section section">
+      <div class="container contact-map-grid">
+        <div class="contact-map-copy reveal">
+          <p class="section-kicker">FIND ZULEX</p>
+          <h2>Your next visit starts here.</h2>
+          <p>Find ZULEX at God's Own Plaza, DLA Road, Asaba, Delta State, Nigeria. The map shows address search results; an exact pin has not been verified.</p>
+          <a class="button button-dark" href="https://www.google.com/maps/search/?api=1&amp;query=God%27s+Own+Plaza%2C+DLA+Road%2C+Asaba%2C+Delta+State%2C+Nigeria" target="_blank" rel="noopener noreferrer">Get Directions <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contact-map-frame reveal">
+          <iframe src="https://www.google.com/maps?q=God%27s%20Own%20Plaza%2C%20DLA%20Road%2C%20Asaba%2C%20Delta%20State%2C%20Nigeria&amp;output=embed" title="Google Maps address search for God's Own Plaza, DLA Road, Asaba, Delta State, Nigeria" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-welcome">
+      <div class="contact-welcome-image image-reveal reveal">
+        <img src="images/LUWT5449.WEBP" alt="Welcoming interior seating at ZULEX Lounge &amp; Club" loading="lazy">
+      </div>
+      <div class="contact-welcome-copy reveal">
+        <p class="section-kicker">WELCOME TO ZULEX</p>
+        <h2>One destination.<br>Many ways to feel at home.</h2>
+        <p>Discover thoughtfully prepared dining, welcoming lounge spaces and entertainment made for sharing. At ZULEX, every experience begins with a warm welcome and room to make the moment your own.</p>
+        <a class="button button-dark" href="about.html#our-spaces">Explore Our Experiences <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="contact-hours-section section" id="opening-hours">
+      <div class="container contact-hours-grid">
+        <div class="contact-hours-intro reveal">
+          <p class="section-kicker">MAKE TIME FOR ZULEX</p>
+          <h2>We look forward to welcoming you.</h2>
+          <p>Our current operating hours will be added once confirmed. Please check back for the latest visit information.</p>
+        </div>
+        <div class="contact-hours-table reveal">
+          <div class="hours-row"><span>Monday</span><strong>Hours to be confirmed</strong></div>
+          <div class="hours-row"><span>Tuesday</span><strong>Hours to be confirmed</strong></div>
+          <div class="hours-row"><span>Wednesday</span><strong>Hours to be confirmed</strong></div>
+          <div class="hours-row"><span>Thursday</span><strong>Hours to be confirmed</strong></div>
+          <div class="hours-row"><span>Friday</span><strong>Hours to be confirmed</strong></div>
+          <div class="hours-row hours-weekend"><span>Saturday</span><strong>Hours to be confirmed</strong></div>
+          <div class="hours-row hours-weekend"><span>Sunday</span><strong>Hours to be confirmed</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-cta">
+      <div class="contact-cta-image" role="img" aria-label="Interior seating area at ZULEX Lounge &amp; Club"></div>
+      <div class="contact-cta-overlay"></div>
+      <div class="contact-cta-copy reveal">
+        <p class="section-kicker">A PLACE AT THE TABLE</p>
+        <h2>We look forward to welcoming you.</h2>
+        <p>Planning a visit or a special occasion? Get in touch with our team and let us help you create a memorable ZULEX experience.</p>
+        <div class="contact-cta-actions">
+          <a class="button button-outline" href="#contact-form">Contact Us</a>
+          <a class="button button-light" href="menu.html#reservation">Reserve a Table</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main contact-footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="index.html" aria-label="ZULEX Club &amp; Lounge home"><span>ZULEX</span><small>LOUNGE</small></a>
+        <p class="footer-official-name">ZULEX Club &amp; Lounge</p>
+        <p>Dining. Lounge. Entertainment.</p>
+        <p class="contact-footer-note">A destination for memorable meals, good company and evenings that unfold beautifully.</p>
+      </div>
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <a href="about.html">Our Story</a>
+        <a href="menu.html">Menu</a>
+        <a href="lounge.html">Lounge</a>
+        <a href="events.html">Events</a>
+      </div>
+      <div class="footer-column">
+        <h3>Visit</h3>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="menu.html#reservation">Reservations</a>
+        <a href="events.html#private-event">Private Events</a>
+      </div>
+      <div class="footer-column footer-business-details contact-footer-details">
+        <h3>Contact</h3>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=God%27s+Own+Plaza%2C+DLA+Road%2C+Asaba%2C+Delta+State%2C+Nigeria" target="_blank" rel="noopener noreferrer">God's Own Plaza, DLA Road, Asaba, Delta State, Nigeria</a>
+        <a href="tel:+2349048500783">09048500783</a>
+        <a href="mailto:ugochukwudivine370@gmail.com">ugochukwudivine370@gmail.com</a>
+        <a href="https://wa.me/2348168987289" target="_blank" rel="noopener noreferrer">WhatsApp the CEO</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=God%27s+Own+Plaza%2C+DLA+Road%2C+Asaba%2C+Delta+State%2C+Nigeria" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 ZULEX Club &amp; Lounge</p>
+      <div><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookie Policy</a></div>
+    </div>
+  </footer>
+
+  <button class="contact-back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

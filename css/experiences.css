@@ -1,0 +1,1355 @@
+.experiences-page {
+  overflow-x: hidden;
+}
+.experiences-page .site-header:not(.scrolled) {
+  background: linear-gradient(180deg, rgba(10, 9, 9, 0.48), transparent);
+}
+.experiences-page .desktop-nav {
+  gap: 20px;
+}
+.experiences-page .nav-item > button.active::after {
+  right: 0;
+}
+.experiences-page .experiences-hero {
+  position: relative;
+  min-height: 720px;
+  height: 100svh;
+  overflow: hidden;
+  background: var(--night);
+  color: var(--white);
+}
+.experiences-page .experiences-hero-image,
+.experiences-page .experiences-hero-shade {
+  position: absolute;
+  inset: 0;
+}
+.experiences-page .experiences-hero-image {
+  background: url("../images/QTWM3655.WEBP") center 48% / cover no-repeat;
+  animation: experienceHeroZoom 15s ease-out both;
+}
+.experiences-page .experiences-hero-shade {
+  background:
+    linear-gradient(90deg, rgba(12, 11, 10, 0.79), rgba(12, 11, 10, 0.2) 76%),
+    linear-gradient(0deg, rgba(10, 9, 8, 0.35), transparent 58%);
+}
+.experiences-page .experiences-hero-copy {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: max(8%, calc((100% - 1280px) / 2));
+  width: min(950px, 82%);
+  transform: translateY(-42%);
+}
+.experiences-page .experiences-hero-copy h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(54px, 7vw, 100px);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 0.96;
+  text-wrap: balance;
+}
+.experiences-page .experiences-hero-copy > p:not(.eyebrow) {
+  max-width: 610px;
+  margin: 26px 0 0;
+  color: rgba(255, 255, 255, 0.82);
+  font-family: var(--editorial);
+  font-size: 23px;
+  line-height: 1.45;
+}
+.experiences-page .experiences-hero-actions,
+.experiences-page .experience-final-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 34px;
+}
+.experiences-page .experiences-scroll-cue {
+  position: absolute;
+  z-index: 2;
+  bottom: 38px;
+  left: 36px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 8px;
+  letter-spacing: 0.24em;
+}
+.experiences-page .experiences-scroll-cue i {
+  width: 48px;
+  height: 1px;
+  background: var(--gold);
+  animation: experienceCue 1.8s ease-in-out infinite;
+}
+.experiences-page .experiences-hero-note {
+  position: absolute;
+  right: 38px;
+  bottom: 38px;
+  color: rgba(255, 255, 255, 0.54);
+  font-size: 8px;
+  letter-spacing: 0.2em;
+}
+
+.experiences-page .experience-introduction {
+  background: var(--cream);
+}
+.experiences-page .experience-intro-grid {
+  display: grid;
+  grid-template-columns: 1.03fr 0.97fr;
+  gap: 9%;
+  align-items: center;
+}
+.experiences-page .experience-intro-image {
+  height: 570px;
+  overflow: hidden;
+  background: #d3c8b7;
+}
+.experiences-page .experience-intro-image img,
+.experiences-page .noir-difference-image img,
+.experiences-page .private-experience-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.experiences-page .experience-intro-copy {
+  max-width: 570px;
+}
+.experiences-page .experience-intro-copy h2,
+.experiences-page .noir-difference-copy h2,
+.experiences-page .restaurant-experience h2,
+.experiences-page .private-experience-copy h2,
+.experiences-page .experience-hours-copy h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(46px, 5vw, 70px);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 1.04;
+}
+.experiences-page .experience-intro-copy > p:not(.section-kicker),
+.experiences-page .noir-difference-copy > p:not(.section-kicker),
+.experiences-page
+  .restaurant-experience
+  .experience-section-heading
+  > p:last-child,
+.experiences-page .private-experience-copy > p:not(.section-kicker),
+.experiences-page .experience-hours-copy > p:not(.section-kicker) {
+  margin: 23px 0 27px;
+  color: var(--muted);
+  font-family: var(--editorial);
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+.experiences-page .signature-experiences {
+  background: var(--white);
+}
+.experiences-page .experience-section-heading {
+  max-width: 780px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+.experiences-page .experience-section-heading h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(43px, 5vw, 68px);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+.experiences-page .experience-section-heading > p:last-child {
+  margin: 17px 0 0;
+  color: var(--muted);
+  font-family: var(--editorial);
+  font-size: 20px;
+}
+.experiences-page .signature-experience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.experiences-page .signature-card {
+  position: relative;
+  min-width: 0;
+  height: 455px;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--night);
+  color: var(--white);
+}
+.experiences-page .signature-card > img,
+.experiences-page .signature-card-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.experiences-page .signature-card > img {
+  z-index: -2;
+  object-fit: cover;
+  transition:
+    transform 0.75s cubic-bezier(0.2, 0.6, 0.2, 1),
+    filter 0.5s;
+}
+.experiences-page .signature-card-shade {
+  z-index: -1;
+  background: linear-gradient(
+    0deg,
+    rgba(10, 9, 8, 0.9),
+    rgba(10, 9, 8, 0.08) 78%
+  );
+  transition: background 0.3s;
+}
+.experiences-page .signature-card:hover > img,
+.experiences-page .signature-card:focus-within > img {
+  transform: scale(1.055);
+  filter: brightness(0.82);
+}
+.experiences-page .signature-card-copy {
+  position: absolute;
+  right: 27px;
+  bottom: 27px;
+  left: 27px;
+}
+.experiences-page .signature-card-number {
+  color: #dec58f;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+}
+.experiences-page .signature-card h3 {
+  margin: 8px 0 8px;
+  font-family: var(--serif);
+  font-size: 31px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+.experiences-page .signature-card p {
+  max-width: 410px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-family: var(--editorial);
+  font-size: 17px;
+  line-height: 1.4;
+}
+.experiences-page .signature-card a {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 18px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.54);
+  color: var(--white);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.experiences-page .signature-card a span {
+  color: #e0c58c;
+  font-size: 14px;
+  transition: transform 0.2s;
+}
+.experiences-page .signature-card a:hover span {
+  transform: translate(3px, -3px);
+}
+
+.experiences-page .noir-difference {
+  background: var(--cream);
+}
+.experiences-page .noir-difference-grid {
+  display: grid;
+  grid-template-columns: 56% 44%;
+  align-items: center;
+}
+.experiences-page .noir-difference-image {
+  position: relative;
+  height: 620px;
+  overflow: hidden;
+  background: #c9c0b3;
+}
+.experiences-page .difference-image-caption {
+  position: absolute;
+  right: 17px;
+  bottom: 17px;
+  padding: 9px 11px;
+  background: rgba(17, 17, 17, 0.75);
+  color: var(--white);
+  font-size: 7px;
+  letter-spacing: 0.18em;
+}
+.experiences-page .noir-difference-copy {
+  max-width: 540px;
+  margin-left: clamp(35px, 7vw, 105px);
+  padding-block: 35px;
+}
+.experiences-page .noir-difference-copy h2 {
+  font-size: clamp(43px, 4.7vw, 64px);
+}
+.experiences-page .difference-points {
+  display: grid;
+  gap: 0;
+  margin: 0 0 25px;
+  padding: 0;
+  list-style: none;
+}
+.experiences-page .difference-points li {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+  font-size: 11px;
+}
+.experiences-page .difference-points li:last-child {
+  border-bottom: 1px solid var(--border);
+}
+.experiences-page .difference-points span {
+  color: var(--dark-gold);
+  font-size: 8px;
+  letter-spacing: 0.12em;
+}
+
+.experiences-page .restaurant-experience {
+  background: var(--white);
+}
+.experiences-page .experience-heading-left {
+  max-width: 810px;
+  margin: 0 0 42px;
+  text-align: left;
+}
+.experiences-page .restaurant-experience h2 {
+  font-size: clamp(42px, 4.7vw, 64px);
+}
+.experiences-page
+  .restaurant-experience
+  .experience-section-heading
+  > p:last-child {
+  max-width: 630px;
+  margin: 15px 0 0;
+}
+.experiences-page .dining-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-rows: 220px 200px;
+  gap: 12px;
+}
+.experiences-page .dining-photo {
+  position: relative;
+  grid-column: span 4;
+  grid-row: span 1;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  background: #d3c8b7;
+}
+.experiences-page .dining-photo-tall {
+  grid-column: span 4;
+  grid-row: 1 / span 2;
+}
+.experiences-page .dining-photo-wide {
+  grid-column: span 5;
+}
+.experiences-page .dining-photo:nth-child(3) {
+  grid-column: span 3;
+}
+.experiences-page .dining-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s;
+}
+.experiences-page .dining-photo:hover img {
+  transform: scale(1.04);
+}
+.experiences-page .dining-photo figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 24px 18px 14px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.68));
+  color: var(--white);
+  font-family: var(--editorial);
+  font-size: 18px;
+}
+.experiences-page .dining-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 11px;
+  margin-top: 30px;
+}
+.experiences-page .button-outline-dark {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+.experiences-page .button-outline-dark:hover {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.experiences-page .lounge-experience {
+  position: relative;
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #121212;
+  color: var(--white);
+}
+.experiences-page .lounge-experience-image,
+.experiences-page .lounge-experience-shade {
+  position: absolute;
+  inset: 0;
+}
+.experiences-page .lounge-experience-image {
+  background: url("../images/RITP2916.WEBP") center 50% / cover no-repeat;
+}
+.experiences-page .lounge-experience-shade {
+  background: linear-gradient(
+    90deg,
+    rgba(12, 11, 10, 0.85),
+    rgba(12, 11, 10, 0.3) 68%,
+    rgba(12, 11, 10, 0.18)
+  );
+}
+.experiences-page .lounge-experience-content {
+  position: relative;
+  z-index: 1;
+  padding-block: 90px;
+}
+.experiences-page .lounge-experience-content h2,
+.experiences-page .entertainment-experience-copy h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(58px, 7vw, 88px);
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  line-height: 0.97;
+}
+.experiences-page .lounge-experience-content > p:not(.section-kicker),
+.experiences-page .entertainment-experience-copy > p:not(.section-kicker) {
+  max-width: 570px;
+  margin: 22px 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-family: var(--editorial);
+  font-size: 21px;
+}
+.experiences-page .lounge-detail-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  max-width: 650px;
+  margin: 24px 0 30px;
+}
+.experiences-page .lounge-detail-list span {
+  padding: 9px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  color: rgba(255, 255, 255, 0.83);
+  font-size: 8px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.experiences-page .entertainment-experience {
+  position: relative;
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #141414;
+  color: var(--white);
+}
+.experiences-page .entertainment-experience-image,
+.experiences-page .entertainment-experience-shade {
+  position: absolute;
+  inset: 0;
+}
+.experiences-page .entertainment-experience-image {
+  background: url("../images/JGSK2324.WEBP") center 54% / cover no-repeat;
+}
+.experiences-page .entertainment-experience-shade {
+  background:
+    linear-gradient(90deg, rgba(12, 10, 14, 0.82), rgba(12, 10, 14, 0.16) 82%),
+    linear-gradient(0deg, rgba(12, 10, 14, 0.22), transparent 50%);
+}
+.experiences-page .entertainment-experience-copy {
+  position: relative;
+  z-index: 1;
+  width: min(1280px, calc(100% - 80px));
+  margin: 0 auto;
+  padding-block: 85px;
+}
+.experiences-page .entertainment-experience-copy h2 {
+  max-width: 740px;
+}
+.experiences-page .entertainment-caption {
+  position: absolute;
+  right: 36px;
+  bottom: 28px;
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 8px;
+  letter-spacing: 0.17em;
+}
+
+.experiences-page .private-experience {
+  background: var(--beige);
+}
+.experiences-page .private-experience-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 45fr) minmax(0, 55fr);
+  align-items: center;
+  gap: 6%;
+}
+.experiences-page .private-experience-copy {
+  max-width: 560px;
+}
+.experiences-page .private-experience-copy h2 {
+  font-size: clamp(48px, 5.2vw, 70px);
+}
+.experiences-page .private-experience-copy > p:not(.section-kicker) {
+  max-width: 520px;
+}
+.experiences-page .private-experience-copy ul {
+  display: grid;
+  gap: 9px;
+  margin: 0 0 26px;
+  padding-left: 18px;
+  color: var(--muted);
+  font-family: var(--editorial);
+  font-size: 17px;
+}
+.experiences-page .private-experience-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+}
+.experiences-page .private-experience-image {
+  position: relative;
+  height: 580px;
+  overflow: hidden;
+  background: #d0c3b4;
+}
+
+.experiences-page .why-noir {
+  background: var(--night);
+  color: var(--white);
+}
+.experiences-page .why-noir .experience-section-heading > p:last-child {
+  color: rgba(255, 255, 255, 0.65);
+}
+.experiences-page .why-noir-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.experiences-page .why-noir-card {
+  min-height: 240px;
+  padding: 25px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.025);
+  transition:
+    border-color 0.25s,
+    transform 0.25s,
+    background 0.25s;
+}
+.experiences-page .why-noir-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(185, 154, 97, 0.72);
+  background: rgba(255, 255, 255, 0.055);
+}
+.experiences-page .why-noir-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  margin-bottom: 20px;
+  border: 1px solid rgba(185, 154, 97, 0.62);
+  border-radius: 50%;
+  color: var(--gold);
+}
+.experiences-page .why-noir-icon svg {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.experiences-page .why-noir-card h3 {
+  margin: 0 0 8px;
+  color: var(--white);
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 500;
+}
+.experiences-page .why-noir-card p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.62);
+  font-family: var(--editorial);
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.experiences-page .experience-gallery {
+  background: var(--cream);
+}
+.experiences-page .experience-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-auto-flow: dense;
+  gap: 11px;
+}
+.experiences-page .experience-gallery-item {
+  position: relative;
+  grid-column: span 4;
+  min-width: 0;
+  height: 280px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  background: #d3c8b7;
+  color: var(--white);
+  cursor: zoom-in;
+  text-align: left;
+}
+.experiences-page .experience-gallery-item.gallery-landscape {
+  grid-column: span 8;
+  height: 330px;
+}
+.experiences-page .experience-gallery-item.gallery-portrait {
+  grid-column: span 4;
+  height: 400px;
+}
+.experiences-page .experience-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition:
+    transform 0.7s,
+    filter 0.4s;
+}
+.experiences-page .experience-gallery-item:hover img,
+.experiences-page .experience-gallery-item:focus-visible img {
+  transform: scale(1.05);
+  filter: brightness(0.8);
+}
+.experiences-page .experience-gallery-item::after {
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.65), transparent);
+  content: "";
+}
+.experiences-page .experience-gallery-caption {
+  position: absolute;
+  z-index: 1;
+  right: 17px;
+  bottom: 15px;
+  left: 17px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 10px;
+}
+.experiences-page .experience-gallery-caption small {
+  display: block;
+  margin-bottom: 3px;
+  color: #dec58f;
+  font-size: 7px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.experiences-page .experience-gallery-caption strong {
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 500;
+}
+.experiences-page .experience-gallery-caption > span:last-child {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 50%;
+  font-size: 13px;
+}
+.experiences-page .experience-gallery-link {
+  margin-top: 35px;
+  text-align: center;
+}
+
+.experiences-page .experience-hours {
+  background: var(--white);
+}
+.experiences-page .experience-hours-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 40fr) minmax(0, 52fr);
+  align-items: center;
+  gap: 8%;
+}
+.experiences-page .experience-hours-copy {
+  max-width: 460px;
+}
+.experiences-page .experience-hours-copy h2 {
+  font-size: clamp(43px, 4.5vw, 60px);
+}
+.experiences-page .experience-hours-copy > p:not(.section-kicker) {
+  font-size: 19px;
+}
+.experiences-page .experience-hours-list {
+  border-top: 1px solid var(--border);
+}
+.experiences-page .experience-hours-list > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 13px 4px;
+  border-bottom: 1px solid var(--border);
+  font-size: 11px;
+}
+.experiences-page .experience-hours-list span {
+  color: var(--muted);
+}
+.experiences-page .experience-hours-list strong {
+  color: var(--ink);
+  font-weight: 500;
+  text-align: right;
+}
+
+.experiences-page .experience-final-cta {
+  position: relative;
+  min-height: 510px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--night);
+  color: var(--white);
+  text-align: center;
+}
+.experiences-page .experience-final-cta-image,
+.experiences-page .experience-final-cta-shade {
+  position: absolute;
+  inset: 0;
+}
+.experiences-page .experience-final-cta-image {
+  background: url("../images/SEVE4844.WEBP") center 50% / cover no-repeat;
+}
+.experiences-page .experience-final-cta-shade {
+  background: rgba(14, 13, 12, 0.69);
+}
+.experiences-page .experience-final-cta-copy {
+  position: relative;
+  z-index: 1;
+  width: min(840px, calc(100% - 40px));
+  padding: 80px 0;
+}
+.experiences-page .experience-final-cta-copy h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(44px, 5.6vw, 74px);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 1.04;
+}
+.experiences-page .experience-final-cta-copy > p:not(.section-kicker) {
+  max-width: 640px;
+  margin: 19px auto 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-family: var(--editorial);
+  font-size: 21px;
+}
+.experiences-page .experience-final-actions {
+  justify-content: center;
+}
+.experiences-page .experiences-footer-main {
+  grid-template-columns: 38% 18% 18% 26%;
+}
+.experiences-page .experiences-footer-note {
+  max-width: 320px;
+  margin-top: 8px;
+}
+.experiences-page .experiences-contact-column > span {
+  display: block;
+  margin: 5px 0;
+  color: rgba(255, 255, 255, 0.62);
+  font-family: var(--editorial);
+  font-size: 15px;
+}
+.experiences-page .experiences-contact-column > a {
+  margin: 4px 0;
+  color: rgba(255, 255, 255, 0.68);
+  font-family: var(--editorial);
+  font-size: 16px;
+}
+.experiences-page .experiences-socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+.experiences-page .experiences-socials a {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  color: var(--white);
+}
+.experiences-page .experiences-socials svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+.experiences-page .experiences-socials svg path {
+  fill: currentColor;
+  stroke: none;
+}
+.experiences-page .experiences-socials .social-dot {
+  fill: currentColor;
+  stroke: none;
+}
+.experiences-page .experiences-back-to-top {
+  position: fixed;
+  z-index: 800;
+  right: 24px;
+  bottom: 24px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(185, 154, 97, 0.75);
+  border-radius: 50%;
+  background: var(--night);
+  color: var(--white);
+  cursor: pointer;
+  font-size: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition:
+    opacity 0.25s,
+    visibility 0.25s,
+    transform 0.25s,
+    background 0.25s;
+}
+.experiences-page .experiences-back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.experiences-page .experiences-back-to-top:hover {
+  background: var(--gold);
+}
+
+.experiences-page .experience-lightbox {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 64px 90px 40px;
+  overflow: hidden;
+  border: 0;
+  background: rgba(16, 15, 14, 0.97);
+  color: var(--white);
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+.experiences-page .experience-lightbox[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.experiences-page .experience-lightbox.is-open {
+  opacity: 1;
+}
+.experiences-page .experience-lightbox::backdrop {
+  background: rgba(16, 15, 14, 0.97);
+}
+.experiences-page .experience-lightbox figure {
+  width: min(1100px, 100%);
+  max-height: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.experiences-page .experience-lightbox-image {
+  display: block;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  max-height: calc(100vh - 180px);
+  object-fit: contain;
+}
+.experiences-page .experience-lightbox figcaption {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+.experiences-page .experience-lightbox-category {
+  color: #d9bf85;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+.experiences-page .experience-lightbox-caption {
+  color: rgba(255, 255, 255, 0.85);
+  font-family: var(--editorial);
+  font-size: 18px;
+  font-weight: 500;
+  text-align: right;
+}
+.experiences-page .experience-lightbox-close,
+.experiences-page .experience-lightbox-arrow {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  border-radius: 50%;
+  background: rgba(20, 19, 18, 0.24);
+  color: var(--white);
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    border-color 0.2s;
+}
+.experiences-page .experience-lightbox-close {
+  top: 24px;
+  right: 28px;
+  width: 44px;
+  height: 44px;
+  font-size: 27px;
+  line-height: 1;
+}
+.experiences-page .experience-lightbox-arrow {
+  top: 50%;
+  width: 48px;
+  height: 48px;
+  font-size: 20px;
+  transform: translateY(-50%);
+}
+.experiences-page .experience-lightbox-previous {
+  left: 25px;
+}
+.experiences-page .experience-lightbox-next {
+  right: 25px;
+}
+.experiences-page .experience-lightbox-close:hover,
+.experiences-page .experience-lightbox-arrow:hover {
+  border-color: var(--gold);
+  background: var(--gold);
+}
+body.experience-lightbox-open {
+  overflow: hidden;
+}
+
+@keyframes experienceHeroZoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.07);
+  }
+}
+@keyframes experienceCue {
+  0%,
+  100% {
+    transform: scaleX(0.55);
+    transform-origin: left;
+    opacity: 0.5;
+  }
+  50% {
+    transform: scaleX(1);
+    transform-origin: left;
+    opacity: 1;
+  }
+}
+
+@media (max-width: 1100px) {
+  .experiences-page .desktop-nav {
+    gap: 12px;
+  }
+  .experiences-page .nav-shell {
+    grid-template-columns: 125px 1fr 155px;
+  }
+  .experiences-page .signature-card {
+    height: 420px;
+  }
+  .experiences-page .signature-card-copy {
+    right: 20px;
+    left: 20px;
+  }
+  .experiences-page .noir-difference-copy {
+    margin-left: 42px;
+  }
+  .experiences-page .noir-difference-image {
+    height: 540px;
+  }
+  .experiences-page .why-noir-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .experiences-page .experiences-footer-main {
+    grid-template-columns: 34% 19% 19% 28%;
+  }
+}
+
+@media (max-width: 820px) {
+  .experiences-page .desktop-nav,
+  .experiences-page .nav-reserve {
+    display: none;
+  }
+  .experiences-page .nav-shell {
+    grid-template-columns: 1fr auto;
+  }
+  .experiences-page .experiences-hero {
+    min-height: 690px;
+    height: 86svh;
+  }
+  .experiences-page .experiences-hero-copy {
+    left: 40px;
+    width: calc(100% - 80px);
+  }
+  .experiences-page .experiences-hero-copy h1 {
+    font-size: clamp(54px, 10vw, 80px);
+  }
+  .experiences-page .experiences-hero-copy > p:not(.eyebrow) {
+    font-size: 20px;
+  }
+  .experiences-page .experiences-hero-note {
+    display: none;
+  }
+  .experiences-page .experience-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+  .experiences-page .experience-intro-image {
+    height: 490px;
+  }
+  .experiences-page .experience-intro-copy {
+    max-width: 700px;
+  }
+  .experiences-page .signature-experience-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .experiences-page .signature-card {
+    height: 420px;
+  }
+  .experiences-page .noir-difference-grid {
+    grid-template-columns: 1fr;
+  }
+  .experiences-page .noir-difference-image {
+    height: 500px;
+  }
+  .experiences-page .noir-difference-copy {
+    max-width: 680px;
+    margin: 45px 0 0;
+    padding: 0;
+  }
+  .experiences-page .dining-photo-grid {
+    grid-template-rows: 200px 180px;
+  }
+  .experiences-page .private-experience-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+  .experiences-page .private-experience-copy {
+    max-width: 700px;
+  }
+  .experiences-page .private-experience-image {
+    height: 500px;
+  }
+  .experiences-page .experience-hours-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .experiences-page .experience-hours-copy {
+    max-width: 650px;
+  }
+  .experiences-page .experiences-footer-main {
+    grid-template-columns: 40% 20% 20% 20%;
+  }
+  .experiences-page .experience-gallery-item,
+  .experiences-page .experience-gallery-item.gallery-landscape {
+    grid-column: span 6;
+    height: 310px;
+  }
+  .experiences-page .experience-gallery-item.gallery-portrait {
+    grid-column: span 6;
+    height: 370px;
+  }
+}
+
+@media (max-width: 560px) {
+  .experiences-page .experiences-hero {
+    min-height: 650px;
+    height: 82svh;
+  }
+  .experiences-page .experiences-hero-image {
+    background-position: 58% center;
+  }
+  .experiences-page .experiences-hero-copy {
+    top: 52%;
+    left: 24px;
+    width: calc(100% - 48px);
+  }
+  .experiences-page .experiences-hero-copy h1 {
+    font-size: clamp(43px, 11vw, 59px);
+  }
+  .experiences-page .experiences-hero-copy > p:not(.eyebrow) {
+    margin-top: 19px;
+    font-size: 18px;
+  }
+  .experiences-page .experiences-hero-actions {
+    flex-direction: column;
+    align-items: start;
+    margin-top: 25px;
+  }
+  .experiences-page .experiences-hero-actions .button {
+    width: 245px;
+  }
+  .experiences-page .experiences-scroll-cue {
+    bottom: 23px;
+    left: 24px;
+  }
+  .experiences-page .experience-intro-image {
+    height: 380px;
+  }
+  .experiences-page .experience-intro-copy h2,
+  .experiences-page .noir-difference-copy h2,
+  .experiences-page .restaurant-experience h2,
+  .experiences-page .private-experience-copy h2,
+  .experiences-page .experience-hours-copy h2 {
+    font-size: 43px;
+  }
+  .experiences-page .experience-intro-copy > p:not(.section-kicker),
+  .experiences-page .noir-difference-copy > p:not(.section-kicker),
+  .experiences-page
+    .restaurant-experience
+    .experience-section-heading
+    > p:last-child,
+  .experiences-page .private-experience-copy > p:not(.section-kicker) {
+    font-size: 19px;
+  }
+  .experiences-page .experience-section-heading {
+    margin-bottom: 32px;
+  }
+  .experiences-page .experience-section-heading h2 {
+    font-size: 42px;
+  }
+  .experiences-page .experience-section-heading > p:last-child {
+    font-size: 18px;
+  }
+  .experiences-page .signature-experience-grid {
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+  .experiences-page .signature-card {
+    height: 390px;
+  }
+  .experiences-page .noir-difference-image {
+    height: 380px;
+  }
+  .experiences-page .noir-difference-copy {
+    margin-top: 34px;
+  }
+  .experiences-page .dining-photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: 250px 190px;
+    gap: 8px;
+  }
+  .experiences-page .dining-photo,
+  .experiences-page .dining-photo-tall {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+  .experiences-page .dining-photo-tall {
+    grid-column: 1 / -1;
+  }
+  .experiences-page .dining-photo-wide,
+  .experiences-page .dining-photo:nth-child(3) {
+    grid-column: span 1;
+  }
+  .experiences-page .dining-photo figcaption {
+    padding: 20px 11px 10px;
+    font-size: 15px;
+  }
+  .experiences-page .dining-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .experiences-page .dining-actions .button {
+    width: 100%;
+  }
+  .experiences-page .lounge-experience,
+  .experiences-page .entertainment-experience {
+    min-height: 590px;
+  }
+  .experiences-page .lounge-experience-content {
+    padding-block: 70px;
+  }
+  .experiences-page .lounge-experience-content h2,
+  .experiences-page .entertainment-experience-copy h2 {
+    font-size: 53px;
+  }
+  .experiences-page .lounge-experience-content > p:not(.section-kicker),
+  .experiences-page .entertainment-experience-copy > p:not(.section-kicker) {
+    font-size: 19px;
+  }
+  .experiences-page .lounge-detail-list {
+    gap: 7px;
+  }
+  .experiences-page .lounge-detail-list span {
+    font-size: 7px;
+  }
+  .experiences-page .entertainment-experience-copy {
+    width: calc(100% - 40px);
+    padding-block: 70px;
+  }
+  .experiences-page .entertainment-caption {
+    right: 18px;
+    bottom: 18px;
+    font-size: 7px;
+  }
+  .experiences-page .private-experience-image {
+    height: 370px;
+  }
+  .experiences-page .private-experience-actions {
+    align-items: start;
+    flex-direction: column;
+    gap: 17px;
+  }
+  .experiences-page .why-noir-grid {
+    grid-template-columns: 1fr;
+  }
+  .experiences-page .why-noir-card {
+    min-height: 0;
+    padding: 22px;
+  }
+  .experiences-page .experience-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .experiences-page .experience-gallery-item,
+  .experiences-page .experience-gallery-item.gallery-landscape,
+  .experiences-page .experience-gallery-item.gallery-portrait {
+    grid-column: span 1;
+    height: 230px;
+  }
+  .experiences-page .experience-gallery-item.gallery-landscape {
+    grid-column: span 2;
+    height: 250px;
+  }
+  .experiences-page .experience-gallery-caption {
+    right: 9px;
+    bottom: 9px;
+    left: 9px;
+  }
+  .experiences-page .experience-gallery-caption strong {
+    font-size: 15px;
+  }
+  .experiences-page .experience-gallery-caption small {
+    font-size: 6px;
+  }
+  .experiences-page .experience-gallery-caption > span:last-child {
+    width: 25px;
+    height: 25px;
+  }
+  .experiences-page .experience-hours-list > div {
+    align-items: start;
+    font-size: 10px;
+  }
+  .experiences-page .experience-hours-list strong {
+    max-width: 58%;
+  }
+  .experiences-page .experience-final-cta {
+    min-height: 500px;
+  }
+  .experiences-page .experience-final-cta-copy {
+    padding-block: 65px;
+  }
+  .experiences-page .experience-final-cta-copy h2 {
+    font-size: 44px;
+  }
+  .experiences-page .experience-final-cta-copy > p:not(.section-kicker) {
+    font-size: 19px;
+  }
+  .experiences-page .experience-final-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+  .experiences-page .experience-final-actions .button {
+    width: min(280px, 100%);
+  }
+  .experiences-page .experiences-footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 34px 20px;
+  }
+  .experiences-page .experiences-footer-main .footer-brand,
+  .experiences-page .experiences-footer-main .experiences-contact-column {
+    grid-column: 1 / -1;
+  }
+  .experiences-page .experiences-back-to-top {
+    right: 14px;
+    bottom: 14px;
+    width: 40px;
+    height: 40px;
+  }
+  .experiences-page .experience-lightbox {
+    padding: 66px 50px 35px;
+  }
+  .experiences-page .experience-lightbox-image {
+    max-height: calc(100vh - 175px);
+  }
+  .experiences-page .experience-lightbox-close {
+    top: 12px;
+    right: 12px;
+    width: 40px;
+    height: 40px;
+  }
+  .experiences-page .experience-lightbox-arrow {
+    width: 38px;
+    height: 38px;
+    font-size: 16px;
+  }
+  .experiences-page .experience-lightbox-previous {
+    left: 7px;
+  }
+  .experiences-page .experience-lightbox-next {
+    right: 7px;
+  }
+  .experiences-page .experience-lightbox figcaption {
+    align-items: start;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .experiences-page .experience-lightbox-caption {
+    text-align: left;
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .experiences-page .experiences-hero-image,
+  .experiences-page .experiences-scroll-cue i {
+    animation: none;
+  }
+  .experiences-page .signature-card > img,
+  .experiences-page .dining-photo img,
+  .experiences-page .experience-gallery-item img {
+    transition: none;
+  }
+}

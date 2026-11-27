@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ZULEX — a luxury destination for dining, lounge experiences and live entertainment.">
+  <title>ZULEX — Dining, Lounge & Entertainment</title>
+  <link rel="icon" type="image/png" href="Favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/preloader.css">
+  <script src="js/preloader.js"></script>
+</head>
+<body>
+  <div class="zulex-preloader" id="zulex-preloader" role="status" aria-live="polite" aria-label="Loading ZULEX website">
+    <div class="zulex-preloader-content">
+      <img class="zulex-preloader-logo" src="images/zulex-preloader.png" width="1152" height="768" fetchpriority="high" alt="ZULEX logo with WELCOME TO ZULEX lettering">
+      <span class="zulex-preloader-progress" aria-hidden="true"></span>
+    </div>
+  </div>
+  <header class="site-header" id="siteHeader">
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="ZULEX Club &amp; Lounge home">
+        <span>ZULEX</span>
+        <small>LOUNGE</small>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="experiences.html">Experiences</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="nav-reserve" href="menu.html#reservation">Reservation</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="events.html">Events</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="button button-gold" href="menu.html#reservation">Make a Reservation</a>
+  </div>
+
+  <main>
+    <section class="hero" id="home" aria-label="ZULEX Club &amp; Lounge introduction">
+      <div class="hero-slides">
+        <article class="hero-slide is-active" data-index="0">
+          <video class="hero-video" autoplay muted loop playsinline poster="images/SEVE4844.WEBP">
+            <source src="https://videos.pexels.com/video-files/3173311/3173311-hd_1920_1080_25fps.mp4" type="video/mp4">
+          </video>
+          <div class="hero-image" style="background-image:url('images/SEVE4844.WEBP')"></div>
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <p class="eyebrow">WELCOME TO ZULEX</p>
+            <h1>AN EXPERIENCE BEYOND EXPECTATIONS</h1>
+            <p class="hero-subtitle">DINING. LOUNGE. ENTERTAINMENT.</p>
+            <p class="hero-description">Discover an extraordinary destination where exceptional dining, unforgettable entertainment and elegant experiences come together.</p>
+            <div class="hero-actions">
+              <a class="button button-light" href="about.html">Discover ZULEX</a>
+              <a class="button button-outline" href="menu.html#reservation">Make a Reservation</a>
+            </div>
+          </div>
+        </article>
+        <article class="hero-slide" data-index="1">
+          <div class="hero-image" style="background-image:url('images/restaurant-hero.png')"></div>
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <p class="eyebrow">THE RESTAURANT</p>
+            <h1>EXPERIENCE EXCEPTIONAL DINING</h1>
+            <p class="hero-subtitle">SEASONAL. BEAUTIFUL. UNFORGETTABLE.</p>
+            <p class="hero-description">A contemporary menu shaped by exceptional ingredients and the quiet confidence of refined hospitality.</p>
+            <div class="hero-actions"><a class="button button-light" href="restaurant.html">Explore Dining</a></div>
+          </div>
+        </article>
+        <article class="hero-slide" data-index="2">
+          <div class="hero-image" style="background-image:url('images/JGSK2324.WEBP')"></div>
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <p class="eyebrow">LIVE AT ZULEX</p>
+            <h1>WHERE ENTERTAINMENT COMES ALIVE</h1>
+            <p class="hero-subtitle">SOUND. LIGHT. ENERGY.</p>
+            <p class="hero-description">World-class performances, intimate evenings and a remarkable atmosphere from dusk until late.</p>
+            <div class="hero-actions"><a class="button button-light" href="club.html">Discover the Club</a></div>
+          </div>
+        </article>
+        <article class="hero-slide" data-index="3">
+          <div class="hero-image" style="background-image:url('images/LUWT5449.WEBP')"></div>
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <p class="eyebrow">PRIVATE OCCASIONS</p>
+            <h1>CELEBRATE EVERY MOMENT</h1>
+            <p class="hero-subtitle">PERSONAL. BEAUTIFUL. SEAMLESS.</p>
+            <p class="hero-description">From milestone celebrations to private dinners, every occasion is considered and impeccably hosted.</p>
+            <div class="hero-actions"><a class="button button-light" href="events.html#private-event">Plan an Event</a></div>
+          </div>
+        </article>
+      </div>
+      <button class="hero-arrow hero-prev" type="button" aria-label="Previous slide">←</button>
+      <button class="hero-arrow hero-next" type="button" aria-label="Next slide">→</button>
+      <div class="hero-pagination" aria-label="Choose slide">
+        <button class="is-active" type="button" data-slide="0"><span>01</span></button>
+        <button type="button" data-slide="1"><span>02</span></button>
+        <button type="button" data-slide="2"><span>03</span></button>
+        <button type="button" data-slide="3"><span>04</span></button>
+      </div>
+      <a class="scroll-cue" href="#welcome" aria-label="Scroll to welcome"><span>SCROLL</span><i></i></a>
+    </section>
+
+    <section class="intro section" id="welcome">
+      <div class="container intro-grid">
+        <p class="section-kicker reveal">WELCOME TO ZULEX</p>
+        <div class="intro-copy reveal">
+          <h2>A destination for dining, celebration and late nights.</h2>
+          <p>ZULEX brings together modern cuisine, sophisticated interiors and unforgettable entertainment under one iconic roof. Every detail is designed to make the ordinary feel extraordinary.</p>
+          <a class="text-link" href="about.html">Discover our story <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="story section">
+      <div class="container story-grid">
+        <div class="story-image reveal image-reveal">
+          <img src="images/LUWT5449.WEBP" alt="Interior seating area at ZULEX Lounge &amp; Club">
+        </div>
+        <div class="story-copy reveal">
+          <p class="section-kicker">OUR STORY</p>
+          <h2>Made for evenings that become memories.</h2>
+          <p>Our inspiration comes from the grand dining rooms and private clubs of Europe, reimagined for modern life. Warm hospitality, beautiful food and effortless entertainment are at the heart of every visit.</p>
+          <div class="story-signature">
+            <strong>ZULEX</strong>
+            <span>Est. 2018</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience-section">
+      <article class="experience experience-dining">
+        <div class="experience-image image-reveal">
+          <img src="images/zulex-restaurant-interior.png" alt="Warm, candlelit ZULEX restaurant interior with a set dining table">
+        </div>
+        <div class="experience-copy reveal">
+          <p class="section-kicker">THE RESTAURANT</p>
+          <h2>Modern cuisine, beautifully served.</h2>
+          <p>Our kitchen celebrates the finest seasonal ingredients with creativity and restraint. Join us for lunch, dinner or an unforgettable tasting menu.</p>
+          <div class="experience-links">
+            <a class="text-link" href="restaurant.html">Explore Restaurant <span>→</span></a>
+            <a class="text-link" href="menu.html#reservation">Reserve a Table <span>→</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="experience experience-lounge">
+        <div class="experience-copy reveal">
+          <p class="section-kicker">THE LOUNGE</p>
+          <h2>Settle into the evening.</h2>
+          <p>Low lighting, sculptural interiors and impeccable cocktails create a lounge made for conversation, celebration and quiet indulgence.</p>
+          <a class="text-link" href="lounge.html">Discover the Lounge <span>→</span></a>
+        </div>
+        <div class="experience-image image-reveal">
+          <img src="images/LUWT5449.WEBP" alt="Interior seating area at ZULEX Lounge &amp; Club">
+        </div>
+      </article>
+    </section>
+
+    <section class="featured-menu section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">FROM THE KITCHEN</p>
+          <h2>Seasonal signatures</h2>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-feature reveal">
+            <div class="menu-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=88" alt="Seasonal tasting plate"></div>
+            <div><h3>Garden to Table</h3><p>Spring vegetables, herb broth, smoked ricotta</p><span>£32</span></div>
+          </article>
+          <article class="menu-feature reveal">
+            <div class="menu-image"><img src="images/JXUD8839.WEBP" alt="Chargrilled meat and seafood"></div>
+            <div><h3>Ember Roast</h3><p>Beef, shallot, bone marrow jus, wild mustard</p><span>£48</span></div>
+          </article>
+          <article class="menu-feature reveal">
+            <div class="menu-image"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=1000&q=88" alt="Elegant dessert"></div>
+            <div><h3>Dark Chocolate</h3><p>Single origin cacao, salted praline, cherry</p><span>£16</span></div>
+          </article>
+        </div>
+        <div class="center-link reveal"><a class="button button-dark" href="restaurant.html">View Full Menu</a></div>
+      </div>
+    </section>
+
+    <section class="club-feature">
+      <img src="images/JGSK2324.WEBP" alt="Guests enjoying live entertainment at ZULEX">
+      <div class="club-overlay"></div>
+      <div class="club-copy reveal">
+        <p class="section-kicker">AFTER DARK</p>
+        <h2>Night becomes an experience.</h2>
+        <p>International talent, intimate performances and a dance floor shaped by exceptional sound.</p>
+        <a class="button button-outline" href="club.html">Enter the Club</a>
+      </div>
+    </section>
+
+    <section class="events-preview section">
+      <div class="container">
+        <div class="section-heading row-heading reveal">
+          <div><p class="section-kicker">WHAT'S ON</p><h2>Upcoming events</h2></div>
+          <a class="text-link" href="events.html">View all events <span>→</span></a>
+        </div>
+        <div class="event-grid">
+          <a class="event-card event-poster-card reveal" href="events.html#corrosive-vibez">
+            <div class="event-image"><img src="images/IMG_E1825.JPG" alt="Official CORROSIVE VIBEZ event poster" loading="lazy" decoding="async"></div>
+            <div class="event-card-copy">
+              <p class="event-type">UPCOMING EVENT</p>
+              <h3>CORROSIVE VIBEZ</h3>
+              <p class="event-date-line">Sunday, 6 December 2026</p>
+              <p class="event-time-line">Red carpet 6 PM · Main event 8 PM</p>
+              <span class="event-age-restriction">18+ ONLY</span>
+            </div>
+          </a>
+          <a class="event-card event-poster-card reveal" href="events.html#xmas-eve-party">
+            <div class="event-image"><img src="images/IMG_E1826.JPG" alt="Official XMAS EVE PARTY event poster" loading="lazy" decoding="async"></div>
+            <div class="event-card-copy">
+              <p class="event-type">UPCOMING EVENT</p>
+              <h3>XMAS EVE PARTY</h3>
+              <p class="event-date-line">24 December 2026</p>
+              <p class="event-time-line">Red carpet 7 PM · Main event 10 PM</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="private-events">
+      <div class="private-image">
+        <img src="images/SEVE4844.WEBP" alt="ZULEX exterior and outdoor dining area illuminated at night">
+      </div>
+      <div class="private-copy reveal">
+        <p class="section-kicker">PRIVATE EVENTS</p>
+        <h2>Every occasion, unmistakably yours.</h2>
+        <p>Our event team creates distinctive celebrations for intimate dinners, weddings, receptions and corporate gatherings.</p>
+        <a class="button button-dark" href="events.html#private-event">Plan Your Event</a>
+      </div>
+    </section>
+
+    <section class="gallery-preview section">
+      <div class="container section-heading reveal">
+        <p class="section-kicker">A GLIMPSE INSIDE</p>
+        <h2>Life at ZULEX</h2>
+      </div>
+      <div class="gallery-strip">
+        <img class="reveal" src="images/QTWM3655.WEBP" alt="ZULEX Lounge &amp; Club daytime exterior">
+        <img class="reveal" src="images/XEMA0355.WEBP" alt="Fruit-garnished cocktails at the bar">
+        <img class="reveal" src="images/JGSK2324.WEBP" alt="Guests enjoying an evening at ZULEX">
+        <img class="reveal" src="images/JXUD8839.WEBP" alt="Grilled food prepared at ZULEX">
+      </div>
+      <div class="center-link reveal"><a class="text-link" href="gallery.html">Explore the gallery <span>→</span></a></div>
+    </section>
+
+    <section class="visit-section">
+      <div class="container visit-grid">
+        <div class="visit-intro reveal">
+          <p class="section-kicker">VISIT ZULEX</p>
+          <h2>Join us for an unforgettable evening.</h2>
+        </div>
+        <div class="visit-details reveal">
+          <p><strong>Monday – Thursday</strong><span>12:00 PM — 12:00 AM</span></p>
+          <p><strong>Friday – Saturday</strong><span>12:00 PM — 2:00 AM</span></p>
+          <p><strong>Sunday</strong><span>12:00 PM — 10:30 PM</span></p>
+        </div>
+        <div class="visit-address reveal">
+          <p><a href="https://www.google.com/maps/search/?api=1&amp;query=God%27s+Own+Plaza%2C+DLA+Road%2C+Asaba%2C+Delta+State%2C+Nigeria" target="_blank" rel="noopener noreferrer">God's Own Plaza, DLA Road, Asaba, Delta State, Nigeria</a></p>
+          <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=God%27s+Own+Plaza%2C+DLA+Road%2C+Asaba%2C+Delta+State%2C+Nigeria" target="_blank" rel="noopener noreferrer">Get Directions <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="reservation-band">
+      <div class="reservation-bg" style="background-image:url('images/LUWT5449.WEBP')"></div>
+      <div class="reservation-overlay"></div>
+      <div class="reservation-content reveal">
+        <p class="section-kicker">RESERVATIONS</p>
+        <h2>Your table awaits.</h2>
+        <a class="button button-light" href="menu.html#reservation">Make a Reservation</a>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container newsletter-grid">
+        <div>
+          <p class="section-kicker">THE ZULEX JOURNAL</p>
+          <h2>Stories, menus and evenings worth knowing.</h2>
+        </div>
+        <form id="newsletterForm" class="newsletter-form">
+          <label class="sr-only" for="newsletterEmail">Email address</label>
+          <input id="newsletterEmail" type="email" placeholder="Email address" required>
+          <button type="submit" aria-label="Subscribe">→</button>
+          <p id="newsletterMessage" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="index.html" aria-label="ZULEX Club &amp; Lounge home"><span>ZULEX</span><small>LOUNGE</small></a>
+        <p class="footer-official-name">ZULEX Club &amp; Lounge</p>
+        <p>Dining. Lounge. Entertainment.</p>
+      </div>
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <a href="about.html">About ZULEX</a>
+        <a href="restaurant.html">Restaurant</a>
+        <a href="lounge.html">Lounge</a>
+        <a href="club.html">Club</a>
+      </div>
+      <div class="footer-column">
+        <h3>Visit</h3>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="events.html#private-event">Private Events</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-column footer-business-details">
+        <h3>Contact</h3>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=God%27s+Own+Plaza%2C+DLA+Road%2C+Asaba%2C+Delta+State%2C+Nigeria" target="_blank" rel="noopener noreferrer">God's Own Plaza, DLA Road, Asaba, Delta State, Nigeria</a>
+        <a href="tel:+2349048500783">09048500783</a>
+        <a href="mailto:ugochukwudivine370@gmail.com">ugochukwudivine370@gmail.com</a>
+        <a href="https://wa.me/2348168987289" target="_blank" rel="noopener noreferrer">WhatsApp the CEO</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=God%27s+Own+Plaza%2C+DLA+Road%2C+Asaba%2C+Delta+State%2C+Nigeria" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 ZULEX Club &amp; Lounge</p>
+      <div><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookie Policy</a></div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/slideshow.js"></script>
+</body>
+</html>

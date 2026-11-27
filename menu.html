@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the ZULEX menu: thoughtful seasonal dishes, zero-proof signature drinks and comforting hot beverages.">
+  <title>Menu — ZULEX Dining</title>
+  <link rel="icon" type="image/png" href="Favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="css/preloader.css">
+  <script src="js/preloader.js"></script>
+</head>
+<body class="menu-page">
+  <div class="zulex-preloader" id="zulex-preloader" role="status" aria-live="polite" aria-label="Loading ZULEX website">
+    <div class="zulex-preloader-content">
+      <img class="zulex-preloader-logo" src="images/zulex-preloader.png" width="1152" height="768" fetchpriority="high" alt="ZULEX logo with WELCOME TO ZULEX lettering">
+      <span class="zulex-preloader-progress" aria-hidden="true"></span>
+    </div>
+  </div>
+  <header class="site-header" id="siteHeader">
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="ZULEX Club &amp; Lounge home">
+        <span>ZULEX</span>
+        <small>LOUNGE</small>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <div class="nav-item menu-nav-item">
+          <button class="active" type="button" aria-expanded="false" aria-current="page">Menu <span aria-hidden="true">⌄</span></button>
+          <div class="nav-dropdown">
+            <a href="#food-menu">Food Menu</a>
+            <a href="#drinks-menu">Drinks Menu</a>
+            <a href="#beverages-menu">Non-Alcoholic Beverages</a>
+            <a href="#hot-beverages">Hot Beverages</a>
+          </div>
+        </div>
+        <a href="experiences.html">Experiences</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="nav-reserve" href="#reservation">Reserve a Table</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="events.html">Events</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="button button-gold" href="#reservation">Reserve a Table</a>
+  </div>
+
+  <main>
+    <section class="menu-hero" aria-labelledby="menu-title">
+      <div class="menu-hero-image" role="img" aria-label="Grilled meat, fish and seafood prepared at ZULEX"></div>
+      <div class="menu-hero-overlay"></div>
+      <div class="menu-hero-copy">
+        <p class="eyebrow">OUR CULINARY SELECTION</p>
+        <h1 id="menu-title">Explore the<br>ZULEX Menu</h1>
+        <p>Discover a carefully curated selection of delicious meals and refreshments prepared to make every visit memorable.</p>
+        <a class="button button-light" href="#menu-categories">Explore the Menu <span aria-hidden="true">↓</span></a>
+      </div>
+      <span class="menu-hero-note" aria-hidden="true">GOOD TASTE, GOOD COMPANY</span>
+    </section>
+
+    <section class="menu-categories section" id="menu-categories">
+      <div class="container">
+        <header class="menu-heading reveal">
+          <p class="section-kicker">A LITTLE SOMETHING FOR EVERY MOMENT</p>
+          <h2>Our menu</h2>
+          <p>Explore the flavours and refreshments that make a visit to ZULEX your own.</p>
+        </header>
+        <div class="menu-category-grid">
+          <a class="menu-category-card reveal" href="#food-menu">
+            <img src="images/JXUD8839.WEBP" alt="Grilled meat, fish and seafood from the ZULEX kitchen" loading="lazy">
+            <span class="category-shade"></span>
+            <span class="category-copy"><small>01 / FROM THE KITCHEN</small><strong>Food Menu</strong><span>Seasonal plates, made to be shared.</span><b>Explore Menu <i aria-hidden="true">↗</i></b></span>
+          </a>
+          <a class="menu-category-card reveal" href="#drinks-menu">
+            <img src="images/XEMA0355.WEBP" alt="Fruit-garnished drinks served at ZULEX" loading="lazy">
+            <span class="category-shade"></span>
+            <span class="category-copy"><small>02 / ZERO-PROOF SIGNATURES</small><strong>Drinks Menu</strong><span>Bright, considered drinks without alcohol.</span><b>Explore Menu <i aria-hidden="true">↗</i></b></span>
+          </a>
+          <a class="menu-category-card reveal" href="#beverages-menu">
+            <img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&amp;fit=crop&amp;w=900&amp;q=88" alt="Freshly made fruit and citrus beverage" loading="lazy">
+            <span class="category-shade"></span>
+            <span class="category-copy"><small>03 / FRESH &amp; COOL</small><strong>Non-Alcoholic</strong><span>Juices, smoothies and refreshing favourites.</span><b>Explore Menu <i aria-hidden="true">↗</i></b></span>
+          </a>
+          <a class="menu-category-card reveal" href="#hot-beverages">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=900&amp;q=88" alt="A warm cup of coffee served with care" loading="lazy">
+            <span class="category-shade"></span>
+            <span class="category-copy"><small>04 / TAKE A MOMENT</small><strong>Hot Beverages</strong><span>Comforting coffee, tea and chocolate.</span><b>Explore Menu <i aria-hidden="true">↗</i></b></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="food-menu-section section" id="food-menu">
+      <div class="container">
+        <div class="menu-heading reveal">
+          <p class="section-kicker">FROM OUR KITCHEN</p>
+          <h2>Food menu</h2>
+          <p>Seasonal cooking, thoughtful details and the pleasure of a meal shared.</p>
+        </div>
+        <div class="food-filter-wrap">
+          <p class="filter-label">BROWSE BY COURSE</p>
+          <div class="food-filters" role="group" aria-label="Filter food menu by course">
+            <button type="button" class="is-active" data-filter="all" aria-pressed="true">All dishes</button>
+            <button type="button" data-filter="starters" aria-pressed="false">Starters</button>
+            <button type="button" data-filter="mains" aria-pressed="false">Main courses</button>
+            <button type="button" data-filter="grills" aria-pressed="false">Grills</button>
+            <button type="button" data-filter="seafood" aria-pressed="false">Seafood</button>
+            <button type="button" data-filter="pasta" aria-pressed="false">Pasta</button>
+            <button type="button" data-filter="desserts" aria-pressed="false">Desserts</button>
+          </div>
+        </div>
+        <div class="food-items" id="foodItems" aria-live="polite"></div>
+        <p class="menu-price-note">Menu items and prices are sample placeholders and can be updated to reflect the current ZULEX offering.</p>
+      </div>
+    </section>
+
+    <section class="taste-feature">
+      <div class="taste-image image-reveal reveal">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&amp;fit=crop&amp;w=1500&amp;q=88" alt="A carefully plated signature dish from the ZULEX kitchen" loading="lazy">
+      </div>
+      <div class="taste-copy reveal">
+        <p class="section-kicker">A TASTE OF ZULEX</p>
+        <h2>Thoughtful ingredients.<br>A feeling that stays.</h2>
+        <p>Our food begins with ingredients worth celebrating. Each dish is shaped with care, served with a sense of occasion and made to be enjoyed at your own pace. It’s thoughtful cooking, warm hospitality and a table that invites you to stay.</p>
+        <a class="text-link" href="#food-menu">Explore our menu <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="drinks-menu-section section" id="drinks-menu">
+      <div class="container">
+        <div class="drinks-intro reveal">
+          <div class="menu-heading">
+            <p class="section-kicker">MIXED WITH INTENTION</p>
+            <h2>Drinks menu</h2>
+          </div>
+          <p>A considered collection of zero-proof signatures, crafted with fresh fruit, herbs and a little ZULEX imagination. Every drink here is non-alcoholic.</p>
+        </div>
+        <div class="drinks-grid" id="drinksItems"></div>
+        <p class="menu-price-note">Drink names, ingredients and prices are editable sample placeholders.</p>
+      </div>
+    </section>
+
+    <section class="beverages-section section" id="beverages-menu">
+      <div class="container">
+        <div class="beverages-header reveal">
+          <div class="menu-heading">
+            <p class="section-kicker">FRESHLY PREPARED</p>
+            <h2>Non-alcoholic beverages</h2>
+            <p>Bright, fresh and full of flavour — for every kind of day.</p>
+          </div>
+          <div class="beverage-stamp" aria-hidden="true"><span>ALL<br>GOOD<br>THINGS</span></div>
+        </div>
+        <div id="beverageGroups" class="beverage-groups"></div>
+      </div>
+    </section>
+
+    <section class="hot-beverages-section section" id="hot-beverages">
+      <div class="container hot-beverages-layout">
+        <div class="hot-beverages-copy reveal">
+          <p class="section-kicker">SLOW DOWN A LITTLE</p>
+          <h2>Something warm, whenever you need it.</h2>
+          <p>Settle in with a carefully prepared coffee, a fragrant cup of tea or a rich hot chocolate. Simple comforts, served beautifully.</p>
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=1000&amp;q=88" alt="Fresh coffee being prepared" loading="lazy">
+        </div>
+        <div id="hotBeverageGroups" class="hot-beverage-groups"></div>
+      </div>
+    </section>
+
+    <section class="dining-moments section">
+      <div class="container">
+        <header class="menu-heading reveal">
+          <p class="section-kicker">A TABLE FOR EVERY TIME OF DAY</p>
+          <h2>Dining at your pace</h2>
+        </header>
+        <div class="dining-moments-grid">
+          <article class="dining-moment reveal">
+            <div class="moment-image"><img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&amp;fit=crop&amp;w=1000&amp;q=88" alt="A relaxed breakfast table with fresh morning dishes" loading="lazy"></div>
+            <p class="section-kicker">A GENTLE START</p><h3>Breakfast</h3>
+            <p>Start the day with fresh flavours, a good coffee and a little room to linger.</p>
+          </article>
+          <article class="dining-moment reveal">
+            <div class="moment-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=1000&amp;q=88" alt="A vibrant lunch plate with seasonal ingredients" loading="lazy"></div>
+            <p class="section-kicker">A MIDDAY PAUSE</p><h3>Lunch</h3>
+            <p>A bright, unhurried table for catching up, stepping away or simply eating well.</p>
+          </article>
+          <article class="dining-moment reveal">
+            <div class="moment-image"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&amp;fit=crop&amp;w=1000&amp;q=88" alt="An elegant dinner served in a softly lit restaurant" loading="lazy"></div>
+            <p class="section-kicker">AN EVENING TO SHARE</p><h3>Dinner</h3>
+            <p>Make an evening of it with thoughtful plates and the unmistakable ZULEX atmosphere.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-reservation" id="reservation">
+      <div class="reservation-image" role="img" aria-label="Interior seating area at ZULEX Lounge &amp; Club"></div>
+      <div class="reservation-shade"></div>
+      <div class="menu-reservation-copy reveal">
+        <p class="section-kicker">MAKE AN EVENING OF IT</p>
+        <h2>Your table is waiting.</h2>
+        <p>Make your next dining experience memorable. Reserve your table and enjoy the ZULEX atmosphere.</p>
+        <button class="button button-light" type="button" data-open-reservation>Reserve a Table</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main menu-footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="index.html" aria-label="ZULEX Club &amp; Lounge home"><span>ZULEX</span><small>LOUNGE</small></a>
+        <p class="footer-official-name">ZULEX Club &amp; Lounge</p>
+        <p>Dining. Lounge. Entertainment.</p>
+        <p class="menu-footer-about">A destination for memorable meals, good company and evenings that unfold beautifully.</p>
+      </div>
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <a href="about.html">Our Story</a>
+        <a href="restaurant.html">Restaurant</a>
+        <a href="lounge.html">Lounge</a>
+        <a href="events.html">Events</a>
+      </div>
+      <div class="footer-column">
+        <h3>Our Menu</h3>
+        <a href="#food-menu">Food Menu</a>
+        <a href="#drinks-menu">Drinks Menu</a>
+        <a href="#beverages-menu">Non-Alcoholic</a>
+        <a href="#hot-beverages">Hot Beverages</a>
+      </div>
+      <div class="footer-column footer-business-details menu-contact-column">
+        <h3>Contact</h3>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=God%27s+Own+Plaza%2C+DLA+Road%2C+Asaba%2C+Delta+State%2C+Nigeria" target="_blank" rel="noopener noreferrer">God's Own Plaza, DLA Road, Asaba, Delta State, Nigeria</a>
+        <a href="tel:+2349048500783">09048500783</a>
+        <a href="mailto:ugochukwudivine370@gmail.com">ugochukwudivine370@gmail.com</a>
+        <a href="https://wa.me/2348168987289" target="_blank" rel="noopener noreferrer">WhatsApp the CEO</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=God%27s+Own+Plaza%2C+DLA+Road%2C+Asaba%2C+Delta+State%2C+Nigeria" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 ZULEX Club &amp; Lounge</p>
+      <div><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookie Policy</a></div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
+
+  <dialog class="reservation-dialog" id="reservationDialog" aria-labelledby="reservationDialogTitle">
+    <div class="reservation-dialog-inner">
+      <button class="dialog-close" type="button" aria-label="Close reservation form">×</button>
+      <p class="section-kicker">A TABLE AT ZULEX</p>
+      <h2 id="reservationDialogTitle">Plan your visit</h2>
+      <p class="reservation-disclaimer">Send your request to ZULEX on WhatsApp. Your table is not reserved until our team confirms availability.</p>
+      <p class="booking-contact-options">For help, call <a href="tel:+2349048500783">09048500783</a>, email <a href="mailto:ugochukwudivine370@gmail.com">ugochukwudivine370@gmail.com</a>, or <a href="https://wa.me/2348168987289" target="_blank" rel="noopener noreferrer">WhatsApp the CEO</a>.</p>
+      <form id="reservationForm">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Phone number<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+        <div class="reservation-fields-row">
+          <label>Date<input name="date" type="date" required></label>
+          <label>Time<input name="time" type="time" required></label>
+        </div>
+        <label>Number of guests
+          <select name="guests" required>
+            <option value="" selected disabled>Select guests</option>
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option>
+          </select>
+        </label>
+        <label>Additional requests <span>(optional)</span><textarea name="requests" rows="3"></textarea></label>
+        <button class="button button-dark" type="submit">Continue in WhatsApp</button>
+        <p class="reservation-form-status whatsapp-form-status" id="reservationStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="js/whatsapp.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

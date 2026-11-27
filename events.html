@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore official ZULEX events and send ticket or private-event enquiries directly to the ZULEX team on WhatsApp.">
+  <title>Events — ZULEX Experiences</title>
+  <link rel="icon" type="image/png" href="Favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/events.css">
+  <link rel="stylesheet" href="css/preloader.css">
+  <script src="js/preloader.js"></script>
+</head>
+<body class="events-page">
+  <div class="zulex-preloader" id="zulex-preloader" role="status" aria-live="polite" aria-label="Loading ZULEX website">
+    <div class="zulex-preloader-content">
+      <img class="zulex-preloader-logo" src="images/zulex-preloader.png" width="1152" height="768" fetchpriority="high" alt="ZULEX logo with WELCOME TO ZULEX lettering">
+      <span class="zulex-preloader-progress" aria-hidden="true"></span>
+    </div>
+  </div>
+  <header class="site-header" id="siteHeader">
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="ZULEX Club &amp; Lounge home">
+        <span>ZULEX</span>
+        <small>LOUNGE</small>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="experiences.html">Experiences</a>
+        <a class="active" href="events.html" aria-current="page">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="nav-reserve" href="menu.html#reservation">Reserve a Table</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="events.html">Events</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="button button-gold" href="menu.html#reservation">Reserve a Table</a>
+  </div>
+
+  <main>
+    <section class="events-hero" aria-labelledby="events-title">
+      <video class="events-hero-video" muted playsinline preload="metadata" poster="images/events-crowd.jpg" aria-hidden="true">
+        <source src="images/video.mp4" type="video/mp4">
+      </video>
+      <div class="events-hero-shade"></div>
+      <div class="events-hero-copy">
+        <p class="eyebrow">EXPERIENCE THE EXTRAORDINARY</p>
+        <h1 id="events-title">Discover what's<br>happening at ZULEX</h1>
+        <p>From unforgettable entertainment to exclusive gatherings, discover the events that bring the ZULEX experience to life.</p>
+        <div class="events-hero-actions">
+          <a class="button button-light" href="#upcoming-events">Explore Upcoming Events <span aria-hidden="true">↓</span></a>
+          <a class="button button-outline" href="#upcoming-events">See Event Information</a>
+        </div>
+      </div>
+      <a class="events-scroll-cue" href="#featured-event"><span>SCROLL TO EXPLORE</span><i></i></a>
+      <span class="events-hero-note" aria-hidden="true">GATHER / CELEBRATE / EXPERIENCE</span>
+    </section>
+
+    <section class="featured-event section" id="featured-event">
+      <div class="container featured-event-grid">
+        <div class="featured-event-image image-reveal reveal">
+          <img id="featuredEventImage" src="images/IMG_E1825.JPG" alt="Official CORROSIVE VIBEZ event poster" loading="lazy" decoding="async">
+          <span class="demo-ribbon">OFFICIAL EVENT POSTER</span>
+        </div>
+        <div class="featured-event-copy reveal">
+          <p class="section-kicker">UPCOMING AT ZULEX</p>
+          <h2 id="featuredEventTitle">CORROSIVE VIBEZ</h2>
+          <p id="featuredEventDescription" hidden></p>
+          <div class="featured-event-meta" id="featuredEventMeta"></div>
+          <p class="demo-price-note">Send a ticket enquiry via WhatsApp. Availability and payment details must be confirmed by ZULEX.</p>
+          <a class="button button-dark" href="#upcoming-events">View Event Details</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="countdown-band" aria-labelledby="countdown-title">
+      <div class="countdown-image" role="img" aria-label="Guests enjoying an evening at ZULEX"></div>
+      <div class="countdown-shade"></div>
+      <div class="container countdown-content">
+        <div>
+          <p class="section-kicker">NEXT UPCOMING EVENT</p>
+          <h2 id="countdown-title">The next ZULEX moment.</h2>
+          <p id="countdownEventName" class="countdown-event-name">CORROSIVE VIBEZ</p>
+          <p class="countdown-demo-note">Sunday, 6 December 2026 · Red carpet 6 PM · Main event 8 PM</p>
+        </div>
+        <div class="countdown-clock" id="eventCountdown" aria-live="polite">
+          <div><strong data-countdown="days">00</strong><span>Days</span></div>
+          <div><strong data-countdown="hours">00</strong><span>Hours</span></div>
+          <div><strong data-countdown="minutes">00</strong><span>Minutes</span></div>
+          <div><strong data-countdown="seconds">00</strong><span>Seconds</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="upcoming-events section" id="upcoming-events">
+      <div class="container">
+        <header class="events-section-heading row-heading reveal">
+          <div>
+            <p class="section-kicker">FIND YOUR NEXT EVENING</p>
+            <h2>Upcoming events</h2>
+            <p>Official event posters and event times for the upcoming ZULEX events.</p>
+          </div>
+          <a class="text-link" href="#private-event">Plan a private event <span aria-hidden="true">→</span></a>
+        </header>
+        <div class="event-filter-wrap">
+          <p class="event-filter-label">EXPLORE THE PROGRAMME</p>
+          <div class="event-filters" role="group" aria-label="Filter events">
+            <button type="button" class="is-active" data-event-filter="all" aria-pressed="true">All Events</button>
+            <button type="button" data-event-filter="upcoming" aria-pressed="false">Upcoming</button>
+            <button type="button" data-event-filter="live" aria-pressed="false">Live Entertainment</button>
+            <button type="button" data-event-filter="special" aria-pressed="false">Special Events</button>
+            <button type="button" data-event-filter="music" aria-pressed="false">Music</button>
+            <button type="button" data-event-filter="private" aria-pressed="false">Private Events</button>
+          </div>
+        </div>
+        <div class="upcoming-event-grid" id="upcomingEventGrid" aria-live="polite"></div>
+        <p class="events-results-count" id="eventsResultsCount" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="past-events section">
+      <div class="container">
+        <header class="events-section-heading row-heading reveal">
+          <div>
+            <p class="section-kicker">A LOOK BACK</p>
+            <h2>Moments we've created</h2>
+            <p>Editorial examples of past gatherings; these are not confirmed ZULEX events.</p>
+          </div>
+          <a class="text-link" href="gallery.html#photo-gallery">View Event Gallery <span aria-hidden="true">→</span></a>
+        </header>
+        <div class="past-event-grid" id="pastEventGrid"></div>
+      </div>
+    </section>
+
+    <section class="private-event" id="private-event">
+      <div class="private-event-image image-reveal reveal">
+        <img src="images/events-dining.jpg" alt="Guests gathered around a table at ZULEX Lounge &amp; Club" loading="lazy">
+      </div>
+      <div class="private-event-copy reveal">
+        <p class="section-kicker">YOUR OCCASION, YOUR WAY</p>
+        <h2>Make it a private experience.</h2>
+        <p>Planning a special celebration, private gathering, or exclusive occasion? Let ZULEX help you create a memorable experience.</p>
+        <p class="booking-contact-options">For assistance, call <a href="tel:+2349048500783">09048500783</a>, email <a href="mailto:ugochukwudivine370@gmail.com">ugochukwudivine370@gmail.com</a>, or <a href="https://wa.me/2348168987289" target="_blank" rel="noopener noreferrer">WhatsApp the CEO</a>.</p>
+        <form class="private-enquiry-form" id="privateEnquiryForm" novalidate>
+          <div class="private-form-grid">
+            <label>Full name<input name="name" type="text" autocomplete="name" required></label>
+            <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+            <label>Phone number<input name="phone" type="tel" autocomplete="tel" required></label>
+            <label>Event type
+              <select name="eventType" required>
+                <option value="">Choose an occasion</option>
+                <option>Private celebration</option>
+                <option>Corporate gathering</option>
+                <option>Dining occasion</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label>Preferred date<input name="date" type="date" required></label>
+            <label>Number of guests<input name="guests" type="number" min="1" max="500" inputmode="numeric" required></label>
+            <label class="private-form-wide">Additional details<textarea name="details" rows="3" placeholder="Share a little about your plans (optional)"></textarea></label>
+          </div>
+          <button class="button button-dark" type="submit">Continue in WhatsApp <span aria-hidden="true">↗</span></button>
+          <p class="form-feedback whatsapp-form-status" id="privateEnquiryFeedback" role="status" aria-live="polite"></p>
+          <p class="whatsapp-request-note">Your enquiry is a request only; it is not confirmed until ZULEX staff replies.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="event-faq section" aria-labelledby="event-faq-title">
+      <div class="container event-faq-layout">
+        <header class="event-faq-heading reveal">
+          <p class="section-kicker">A FEW HELPFUL DETAILS</p>
+          <h2 id="event-faq-title">Frequently asked questions</h2>
+          <p>Event information shown here is limited to the details on the official posters.</p>
+        </header>
+        <div class="event-faq-list reveal" id="eventFaqList">
+          <details>
+            <summary>How do I purchase event tickets?<span aria-hidden="true">＋</span></summary>
+            <p>Use the event details to send a ticket enquiry on WhatsApp. Availability and payment details must be confirmed by ZULEX; an enquiry does not reserve or purchase tickets.</p>
+          </details>
+          <details>
+            <summary>Can I purchase multiple tickets?<span aria-hidden="true">＋</span></summary>
+            <p>Enter the ticket type you have in mind, or leave it blank and ask ZULEX to advise. Ticket types and availability are not confirmed here.</p>
+          </details>
+          <details>
+            <summary>Can I reserve a table?<span aria-hidden="true">＋</span></summary>
+            <p>Table-reservation arrangements are not listed on these posters, and this page cannot confirm an event table booking.</p>
+          </details>
+          <details>
+            <summary>Can I view my booking details?<span aria-hidden="true">＋</span></summary>
+            <p>This page does not issue event tickets or confirm bookings.</p>
+          </details>
+          <details>
+            <summary>Are tickets refundable?<span aria-hidden="true">＋</span></summary>
+            <p>No ticket sales are processed on this page. Confirm any refund terms directly with ZULEX before booking.</p>
+          </details>
+          <details>
+            <summary>How do I contact ZULEX about an event?<span aria-hidden="true">＋</span></summary>
+            <p>Use the ticket enquiry button on an event's details to ask ZULEX about availability and payment arrangements.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="events-final-cta">
+      <div class="events-final-cta-image" role="img" aria-label="ZULEX exterior and outdoor dining area illuminated at night"></div>
+      <div class="events-final-cta-shade"></div>
+      <div class="events-final-cta-copy reveal">
+        <p class="section-kicker">MAKE ROOM FOR A MOMENT</p>
+        <h2>Find your evening at ZULEX.</h2>
+        <p>Explore the official posters and listed event times.</p>
+        <div class="events-final-actions">
+          <a class="button button-light" href="#upcoming-events">Explore Events</a>
+          <a class="button button-outline" href="#private-event">Plan a Private Event</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main events-footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="index.html" aria-label="ZULEX Club &amp; Lounge home"><span>ZULEX</span><small>LOUNGE</small></a>
+        <p class="footer-official-name">ZULEX Club &amp; Lounge</p>
+        <p>Dining. Lounge. Entertainment.</p>
+        <p class="events-footer-note">A destination for memorable meals, good company and evenings that unfold beautifully.</p>
+      </div>
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <a href="about.html">Our Story</a>
+        <a href="restaurant.html">Restaurant</a>
+        <a href="lounge.html">Lounge</a>
+        <a href="events.html" aria-current="page">Events</a>
+      </div>
+      <div class="footer-column">
+        <h3>Discover</h3>
+        <a href="gallery.html">Gallery</a>
+        <a href="menu.html">Menu</a>
+        <a href="club.html">Entertainment</a>
+        <a href="events.html#private-event">Private Events</a>
+      </div>
+      <div class="footer-column footer-business-details events-contact-column">
+        <h3>Contact</h3>
+        <a href="contact.html">Get in touch</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=God%27s+Own+Plaza%2C+DLA+Road%2C+Asaba%2C+Delta+State%2C+Nigeria" target="_blank" rel="noopener noreferrer">God's Own Plaza, DLA Road, Asaba, Delta State, Nigeria</a>
+        <a href="tel:+2349048500783">09048500783</a>
+        <a href="mailto:ugochukwudivine370@gmail.com">ugochukwudivine370@gmail.com</a>
+        <a href="https://wa.me/2348168987289" target="_blank" rel="noopener noreferrer">WhatsApp the CEO</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=God%27s+Own+Plaza%2C+DLA+Road%2C+Asaba%2C+Delta+State%2C+Nigeria" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 ZULEX Club &amp; Lounge</p>
+      <div><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookie Policy</a></div>
+    </div>
+  </footer>
+
+  <button class="events-back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
+
+  <dialog class="event-dialog details-dialog" id="eventDetailsDialog" aria-labelledby="detailsTitle">
+    <button class="dialog-close" type="button" data-close-dialog aria-label="Close event details">×</button>
+    <div class="details-dialog-content" id="eventDetailsContent"></div>
+  </dialog>
+
+  <dialog class="event-dialog ticket-inquiry-dialog" id="ticketInquiryDialog" aria-labelledby="ticketInquiryTitle">
+    <button class="dialog-close" type="button" data-close-dialog aria-label="Close ticket enquiry">×</button>
+    <div class="ticket-inquiry-content">
+      <p class="section-kicker">TICKET ENQUIRY</p>
+      <h2 id="ticketInquiryTitle">Ask ZULEX about tickets.</h2>
+      <p class="ticket-inquiry-notice">This sends an enquiry only. Ticket types, availability, and payment arrangements must be confirmed by ZULEX. Do not send card details, PINs, passwords, or CVVs.</p>
+      <p class="booking-contact-options">For assistance, call <a href="tel:+2349048500783">09048500783</a>, email <a href="mailto:ugochukwudivine370@gmail.com">ugochukwudivine370@gmail.com</a>, or <a href="https://wa.me/2348168987289" target="_blank" rel="noopener noreferrer">WhatsApp the CEO</a>.</p>
+      <div class="ticket-age-gate" id="ticketAgeGate" hidden>
+        <h3>Age-restricted event</h3>
+        <p>This event is 18+ only. Confirm your age to continue to the ticket enquiry form.</p>
+        <label>Date of birth
+          <input id="ticketBirthDate" type="date" required>
+          <small>Your date of birth is checked in this browser only and is not included in the WhatsApp message.</small>
+        </label>
+        <p class="ticket-age-status" id="ticketAgeStatus" role="status" aria-live="polite"></p>
+        <button class="button button-dark" id="verifyTicketAge" type="button">Continue</button>
+      </div>
+      <form id="ticketInquiryForm" novalidate hidden>
+        <input id="ticketInquiryEvent" name="event" type="hidden">
+        <p class="ticket-inquiry-event" id="ticketInquiryEventName"></p>
+        <label>Your name<input name="name" type="text" autocomplete="name" required></label>
+        <label>Phone number<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>Ticket type (if known)<input name="ticketType" type="text" placeholder="Leave blank if you would like ZULEX to advise"></label>
+        <label>Number of tickets<input name="quantity" type="number" min="1" step="1" value="1" inputmode="numeric" required></label>
+        <p class="ticket-inquiry-status whatsapp-form-status" id="ticketInquiryStatus" role="status" aria-live="polite"></p>
+        <button class="button button-dark" type="submit">Continue in WhatsApp</button>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="js/whatsapp.js"></script>
+  <script src="js/events.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
