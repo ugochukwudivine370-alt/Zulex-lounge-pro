@@ -1,6 +1,7 @@
 :root {
   --cream: #f8f6f1;
   --white: #fff;
+  --surface: var(--white);
   --ink: #242424;
   --muted: #77736d;
   --gold: #b99a61;
@@ -25,12 +26,12 @@
 }
 html {
   scroll-behavior: smooth;
-  background: #000;
+  background: var(--cream);
 }
 body {
   margin: 0;
   color: var(--ink);
-  background: #000;
+  background: var(--cream);
   font-family: var(--sans);
   font-size: 16px;
   line-height: 1.7;
@@ -89,7 +90,7 @@ input {
   height: 94px;
   margin-inline: auto;
   display: grid;
-  grid-template-columns: 180px 1fr 180px;
+  grid-template-columns: 180px minmax(0, 1fr) 180px auto;
   align-items: center;
 }
 .brand {
@@ -189,6 +190,41 @@ input {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   transition: 0.25s;
+}
+.theme-toggle {
+  display: inline-flex;
+  min-width: 42px;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  padding: 8px 11px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background 0.25s, border-color 0.25s, color 0.25s;
+}
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+.theme-toggle-icon {
+  font-size: 17px;
+  line-height: 1;
+}
+.scrolled .theme-toggle {
+  border-color: var(--ink);
+}
+.scrolled .theme-toggle:hover {
+  background: rgba(36, 36, 36, 0.08);
 }
 .scrolled .nav-reserve {
   border-color: var(--ink);
@@ -341,7 +377,7 @@ input {
   transition: 0.25s;
 }
 .button-light {
-  background: var(--white);
+  background: var(--surface);
   color: var(--ink);
 }
 .button-light:hover {
@@ -353,7 +389,7 @@ input {
   color: var(--white);
 }
 .button-outline:hover {
-  background: var(--white);
+  background: var(--surface);
   color: var(--ink);
 }
 .button-gold {
@@ -410,7 +446,7 @@ input {
   right: 24px;
 }
 .hero-arrow:hover {
-  background: var(--white);
+  background: var(--surface);
   color: var(--ink);
 }
 .hero-pagination {
@@ -515,7 +551,7 @@ input {
 }
 
 .story {
-  background: var(--white);
+  background: var(--surface);
 }
 .story-grid {
   display: grid;
@@ -600,7 +636,7 @@ input {
 }
 .experience-lounge {
   grid-template-columns: 37% 63%;
-  background: var(--white);
+  background: var(--surface);
 }
 .experience-lounge .experience-copy {
   justify-self: end;
@@ -972,7 +1008,7 @@ input {
 
 .newsletter {
   padding: 76px 0;
-  background: var(--white);
+  background: var(--surface);
 }
 .newsletter-grid {
   display: grid;

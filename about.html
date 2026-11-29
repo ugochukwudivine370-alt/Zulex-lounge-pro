@@ -14,6 +14,8 @@
   <link rel="stylesheet" href="css/animations.css">
   <link rel="stylesheet" href="css/about.css">
   <link rel="stylesheet" href="css/preloader.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script src="js/theme.js"></script>
   <script src="js/preloader.js"></script>
 </head>
 <body class="about-page">
@@ -39,6 +41,10 @@
         <a href="contact.html">Contact</a>
       </nav>
       <a class="nav-reserve" href="menu.html#reservation">Reservation</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">
+        <span class="theme-toggle-icon" aria-hidden="true">☾</span>
+        <span class="theme-toggle-label">Dark mode</span>
+      </button>
       <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
         <span></span><span></span>
       </button>
@@ -314,12 +320,13 @@
     </div>
     <div class="container footer-bottom">
       <p>© 2026 ZULEX Club &amp; Lounge</p>
-      <div><a href="contact.html">Privacy</a><a href="contact.html">Terms</a><a href="contact.html">Cookie Policy</a></div>
+      <div><a href="contact.html#contact-form">Privacy</a><a href="contact.html#contact-form">Terms</a><a href="contact.html#contact-form">Cookie Policy</a></div>
     </div>
   </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/whatsapp.js"></script>
   <script src="js/main.js"></script>
   <script src="js/about.js"></script>
 </body>

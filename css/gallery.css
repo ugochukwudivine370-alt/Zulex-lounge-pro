@@ -164,7 +164,7 @@
 
 .photo-gallery-section {
   padding: 112px 0 120px;
-  background: var(--white);
+  background: var(--surface);
 }
 .gallery-section-heading {
   max-width: 760px;
@@ -383,7 +383,7 @@
     color 0.2s;
 }
 .gallery-item:hover .gallery-item-view {
-  background: var(--white);
+  background: var(--surface);
   color: var(--ink);
 }
 .gallery-load-wrap {

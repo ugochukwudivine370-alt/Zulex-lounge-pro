@@ -536,9 +536,23 @@
   displayEvents();
   renderPastEvents();
 
-  const requestedEventId = window.location.hash.slice(1);
-  if (getEvent(requestedEventId)) {
+  function openRequestedEventFromHash() {
+    const requestedEventId = decodeURIComponent(window.location.hash.slice(1));
+    if (!getEvent(requestedEventId)) return;
     document.getElementById(requestedEventId).scrollIntoView();
-    openEventDetails(requestedEventId);
+    if (!detailsDialog.open) openEventDetails(requestedEventId);
   }
+
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest('a[href^="#"]');
+    const eventId = link?.hash.slice(1);
+    if (!eventId || !getEvent(decodeURIComponent(eventId))) return;
+    event.preventDefault();
+    if (window.location.hash !== link.hash) {
+      window.history.pushState(null, "", link.hash);
+    }
+    openRequestedEventFromHash();
+  });
+  window.addEventListener("hashchange", openRequestedEventFromHash);
+  openRequestedEventFromHash();
 })();

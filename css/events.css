@@ -90,7 +90,7 @@
 
 .events-page .past-events { background: var(--cream); }
 .events-page .past-event-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-.events-page .past-card { background: var(--white); }
+.events-page .past-card { background: var(--surface); }
 .events-page .past-card-image { height: 280px; overflow: hidden; }
 .events-page .past-card-image img,
 .events-page .past-card-image video { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
@@ -143,7 +143,7 @@
 .events-page .ticket-inquiry-content .ticket-inquiry-status.is-error { color: #9c3224; }
 .events-page .ticket-inquiry-content form > button { justify-self: start; min-height: 44px; cursor: pointer; }
 
-.events-page .event-faq { background: var(--white); }
+.events-page .event-faq { background: var(--surface); }
 .events-page .event-faq-layout { display: grid; grid-template-columns: 38% 62%; gap: 70px; }
 .events-page .event-faq-heading h2 { font-size: clamp(40px, 4.2vw, 58px); }
 .events-page .event-faq-heading > p:last-child { max-width: 360px; color: var(--muted); font-family: var(--editorial); font-size: 18px; }
@@ -213,7 +213,7 @@
 .events-page .booking-step-labels { display: flex; gap: 18px; margin: 25px 0; padding: 13px 0; border-block: 1px solid var(--border); color: var(--muted); font-size: 9px; letter-spacing: .1em; text-transform: uppercase; }
 .events-page .booking-step-labels b { margin-right: 5px; color: var(--dark-gold); }
 .events-page .booking-dialog-grid { display: grid; grid-template-columns: 1fr 290px; align-items: start; gap: 28px; }
-.events-page .booking-event-preview { display: grid; grid-template-columns: 100px 1fr; gap: 15px; align-items: center; margin-bottom: 22px; padding: 12px; background: var(--white); }
+.events-page .booking-event-preview { display: grid; grid-template-columns: 100px 1fr; gap: 15px; align-items: center; margin-bottom: 22px; padding: 12px; background: var(--surface); }
 .events-page .booking-event-preview img { width: 100px; height: 78px; object-fit: cover; }
 .events-page .booking-event-preview p { margin: 0 0 4px; color: var(--dark-gold); font-size: 8px; letter-spacing: .15em; text-transform: uppercase; }
 .events-page .booking-event-preview h3 { margin: 0 0 3px; font-family: var(--serif); font-size: 20px; font-weight: 500; }
@@ -222,7 +222,7 @@
 .events-page .ticket-type-fieldset legend, .events-page .payment-methods legend { margin-bottom: 10px; font-family: var(--serif); font-size: 20px; }
 .events-page .ticket-type-options { display: grid; gap: 8px; }
 .events-page .ticket-option { display: grid; grid-template-columns: 18px 1fr auto; align-items: center; gap: 12px; min-height: 70px; border: 1px solid var(--border); padding: 12px; background: rgba(255,255,255,.48); cursor: pointer; }
-.events-page .ticket-option:has(input:checked) { border-color: var(--gold); background: var(--white); box-shadow: inset 3px 0 var(--gold); }
+.events-page .ticket-option:has(input:checked) { border-color: var(--gold); background: var(--surface); box-shadow: inset 3px 0 var(--gold); }
 .events-page .ticket-option:has(input:disabled) { opacity: .48; cursor: not-allowed; }
 .events-page .ticket-option input, .events-page .payment-methods input { accent-color: var(--dark-gold); }
 .events-page .ticket-option-copy strong, .events-page .ticket-option-copy small { display: block; }
@@ -232,7 +232,7 @@
 .events-page .quantity-row { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin: 17px 0 23px; }
 .events-page .quantity-row > div:first-child > label { display: block; font-size: 10px; font-weight: 600; }
 .events-page .quantity-row small { display: block; margin-top: 4px; color: var(--muted); font-size: 9px; }
-.events-page .quantity-control { display: flex; height: 40px; border: 1px solid var(--border); background: var(--white); }
+.events-page .quantity-control { display: flex; height: 40px; border: 1px solid var(--border); background: var(--surface); }
 .events-page .quantity-control button { width: 38px; border: 0; background: transparent; color: var(--ink); cursor: pointer; font-size: 18px; }
 .events-page .quantity-control input { width: 48px; border: 0; padding: 0; background: transparent; text-align: center; font-size: 12px; -moz-appearance: textfield; }
 .events-page .quantity-control input::-webkit-inner-spin-button, .events-page .quantity-control input::-webkit-outer-spin-button { margin: 0; -webkit-appearance: none; }
@@ -257,7 +257,7 @@
 
 .events-page .checkout-dialog { width: min(720px, calc(100% - 34px)); }
 .events-page .checkout-dialog-content, .events-page .success-dialog-content { padding: 45px clamp(21px, 5vw, 48px) 38px; }
-.events-page .checkout-order-card { margin: 23px 0; padding: 18px; background: var(--white); }
+.events-page .checkout-order-card { margin: 23px 0; padding: 18px; background: var(--surface); }
 .events-page .checkout-order-card h3 { margin: 0 0 12px; font-family: var(--serif); font-size: 22px; font-weight: 500; }
 .events-page .checkout-order-line { display: flex; justify-content: space-between; gap: 14px; padding: 8px 0; border-top: 1px solid var(--border); font-size: 11px; }
 .events-page .checkout-order-line span:first-child { color: var(--muted); }
@@ -272,7 +272,7 @@
 .events-page .checkout-safety-note { padding: 12px; background: #eee8dc; color: #5d4b30; font-size: 10px; line-height: 1.5; }
 .events-page .checkout-actions, .events-page .success-actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-top: 15px; }
 .events-page .button-quiet { min-height: 48px; border: 1px solid var(--border); background: transparent; color: var(--ink); cursor: pointer; }
-.events-page .button-quiet:hover { border-color: var(--ink); background: var(--white); }
+.events-page .button-quiet:hover { border-color: var(--ink); background: var(--surface); }
 .events-page .checkout-actions .button { font-size: 9px; }
 
 .events-page .success-dialog { width: min(760px, calc(100% - 34px)); }
@@ -294,7 +294,7 @@
 .events-page .demo-ticket-main dt { color: rgba(255,255,255,.55); font-size: 7px; letter-spacing: .12em; text-transform: uppercase; }
 .events-page .demo-ticket-main dd { overflow-wrap: anywhere; margin: 2px 0 0; font-size: 9px; }
 .events-page .qr-placeholder { display: grid; width: 100px; height: 100px; place-items: center; border: 5px solid var(--white); background: repeating-conic-gradient(#292929 0% 25%, #f5f2eb 0% 50%) 50% / 12px 12px; color: var(--ink); }
-.events-page .qr-placeholder span { display: grid; width: 55px; height: 40px; place-items: center; background: var(--white); font-size: 8px; font-weight: 700; line-height: 1.2; text-align: center; }
+.events-page .qr-placeholder span { display: grid; width: 55px; height: 40px; place-items: center; background: var(--surface); font-size: 8px; font-weight: 700; line-height: 1.2; text-align: center; }
 .events-page .demo-ticket-bottom { padding-top: 12px; border-top: 1px dashed rgba(255,255,255,.28); }
 
 @keyframes eventsHeroZoom { from { transform: scale(1); } to { transform: scale(1.06); } }

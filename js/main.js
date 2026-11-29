@@ -142,14 +142,22 @@
   if (newsletterForm) {
     newsletterForm.addEventListener("submit", (event) => {
       event.preventDefault();
+      if (!newsletterForm.reportValidity()) return;
+
       const email = document.getElementById("newsletterEmail").value.trim();
       const message = document.getElementById("newsletterMessage");
-      if (!email) return;
-      const subscribers = JSON.parse(localStorage.getItem("noirNewsletter") || "[]");
-      if (!subscribers.includes(email)) subscribers.push(email);
-      localStorage.setItem("noirNewsletter", JSON.stringify(subscribers));
-      message.textContent = "Thank you — you are on the list.";
-      newsletterForm.reset();
+      window.ZulexWhatsApp.openChat(
+        [
+          "Hello ZULEX Club & Lounge,",
+          "",
+          "I would like to receive ZULEX news and updates.",
+          `Email: ${email}`,
+          "",
+          "Thank you."
+        ].join("\n"),
+        message,
+        "newsletter signup request"
+      );
     });
   }
 

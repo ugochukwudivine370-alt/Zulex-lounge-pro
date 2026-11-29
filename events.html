@@ -14,6 +14,8 @@
   <link rel="stylesheet" href="css/animations.css">
   <link rel="stylesheet" href="css/events.css">
   <link rel="stylesheet" href="css/preloader.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script src="js/theme.js"></script>
   <script src="js/preloader.js"></script>
 </head>
 <body class="events-page">
@@ -39,6 +41,10 @@
         <a href="contact.html">Contact</a>
       </nav>
       <a class="nav-reserve" href="menu.html#reservation">Reserve a Table</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">
+        <span class="theme-toggle-icon" aria-hidden="true">☾</span>
+        <span class="theme-toggle-label">Dark mode</span>
+      </button>
       <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
         <span></span><span></span>
       </button>
@@ -89,7 +95,7 @@
           <p id="featuredEventDescription" hidden></p>
           <div class="featured-event-meta" id="featuredEventMeta"></div>
           <p class="demo-price-note">Send a ticket enquiry via WhatsApp. Availability and payment details must be confirmed by ZULEX.</p>
-          <a class="button button-dark" href="#upcoming-events">View Event Details</a>
+          <a class="button button-dark" href="#corrosive-vibez">View Event Details</a>
         </div>
       </div>
     </section>
@@ -273,7 +279,7 @@
     </div>
     <div class="container footer-bottom">
       <p>© 2026 ZULEX Club &amp; Lounge</p>
-      <div><a href="contact.html">Privacy</a><a href="contact.html">Terms</a><a href="contact.html">Cookie Policy</a></div>
+      <div><a href="contact.html#contact-form">Privacy</a><a href="contact.html#contact-form">Terms</a><a href="contact.html#contact-form">Cookie Policy</a></div>
     </div>
   </footer>
 

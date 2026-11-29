@@ -197,7 +197,7 @@
 }
 
 .food-menu-section {
-  background: var(--white);
+  background: var(--surface);
 }
 .food-gallery-heading {
   margin: 45px 0 18px;
@@ -564,7 +564,7 @@
 }
 
 .hot-beverages-section {
-  background: var(--white);
+  background: var(--surface);
 }
 .hot-beverages-layout {
   display: grid;
@@ -836,7 +836,7 @@
   padding: 9px 11px;
   border: 1px solid var(--border);
   border-radius: 0;
-  background: var(--white);
+  background: var(--surface);
   color: var(--ink);
   font-size: 14px;
 }

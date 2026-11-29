@@ -56,7 +56,7 @@
     status.replaceChildren();
     status.append(
       document.createTextNode(
-        `Opening WhatsApp to complete your ${requestType}. Press Send to deliver your message; booking requests remain pending until ZULEX confirms them. `
+        `Opening WhatsApp to complete your ${requestType}. Press Send to deliver your message; requests are not confirmed until ZULEX replies. `
       )
     );
 

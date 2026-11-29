@@ -4,7 +4,13 @@
   }
   .nav-shell {
     width: calc(100% - 48px);
-    grid-template-columns: 140px 1fr 150px;
+    grid-template-columns: 140px minmax(0, 1fr) 150px auto;
+  }
+  .theme-toggle-label {
+    display: none;
+  }
+  .theme-toggle {
+    padding-inline: 8px;
   }
   .desktop-nav {
     gap: 18px;
@@ -45,7 +51,7 @@
   .nav-shell {
     height: 76px;
     width: calc(100% - 40px);
-    grid-template-columns: 1fr auto;
+    grid-template-columns: minmax(0, 1fr) auto auto;
   }
   .brand span {
     font-size: 27px;

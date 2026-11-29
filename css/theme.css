@@ -1,0 +1,33 @@
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --cream: #181715;
+  --surface: #242220;
+  --ink: #f2efe9;
+  --muted: #b8b1a6;
+  --dark-gold: #d3b77f;
+  --beige: #24221f;
+  --border: #3b3832;
+}
+
+:root[data-theme="dark"] .site-header.scrolled {
+  background: rgba(24, 23, 21, 0.97);
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+:root[data-theme="dark"] .site-header.scrolled .theme-toggle,
+:root[data-theme="dark"] .site-header.scrolled .nav-reserve {
+  border-color: var(--border);
+}
+
+:root[data-theme="dark"] .site-header.scrolled .theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+:root[data-theme="dark"] body[class] input:not([type="checkbox"]):not([type="radio"]),
+:root[data-theme="dark"] body[class] select:not([disabled]),
+:root[data-theme="dark"] body[class] textarea:not([disabled]) {
+  border-color: var(--border);
+  background-color: var(--surface);
+  color: var(--ink);
+}

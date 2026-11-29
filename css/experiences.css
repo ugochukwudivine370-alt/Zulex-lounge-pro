@@ -145,7 +145,7 @@
 }
 
 .experiences-page .signature-experiences {
-  background: var(--white);
+  background: var(--surface);
 }
 .experiences-page .experience-section-heading {
   max-width: 780px;
@@ -318,7 +318,7 @@
 }
 
 .experiences-page .restaurant-experience {
-  background: var(--white);
+  background: var(--surface);
 }
 .experiences-page .experience-heading-left {
   max-width: 810px;
@@ -693,7 +693,7 @@
 }
 
 .experiences-page .experience-hours {
-  background: var(--white);
+  background: var(--surface);
 }
 .experiences-page .experience-hours-grid {
   display: grid;
