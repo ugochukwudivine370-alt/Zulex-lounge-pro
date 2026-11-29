@@ -53,6 +53,91 @@
     revealItems.forEach((item) => item.classList.add("is-visible"));
   }
 
+  const ambientVideos = Array.from(document.querySelectorAll(".ambient-video"));
+  if (ambientVideos.length) {
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    function playAmbientVideo(video) {
+      if (video.dataset.inView !== "true") return;
+
+      if (video.readyState < 1) {
+        if (video.dataset.metadataPending === "true") return;
+        video.dataset.metadataPending = "true";
+        video.addEventListener("loadedmetadata", () => {
+          delete video.dataset.metadataPending;
+          playAmbientVideo(video);
+        }, { once: true });
+        video.load();
+        return;
+      }
+
+      const clipStart = Number(video.dataset.clipStart || "0");
+      const clipEnd = Number(video.dataset.clipEnd);
+      if (
+        !Number.isFinite(clipStart) ||
+        !Number.isFinite(clipEnd) ||
+        clipStart < 0 ||
+        clipEnd <= clipStart ||
+        clipEnd > video.duration
+      ) {
+        console.error("Invalid clip range for ambient video:", video.currentSrc || video.src);
+        return;
+      }
+
+      const startPlayback = () => {
+        if (video.dataset.inView !== "true" || reducedMotion.matches) return;
+        const playback = video.play();
+        if (playback) {
+          playback.catch((error) => console.error("An ambient video could not start:", error));
+        }
+      };
+
+      if (video.currentTime < clipStart || video.currentTime >= clipEnd) {
+        video.addEventListener("seeked", startPlayback, { once: true });
+        video.currentTime = clipStart;
+      } else {
+        startPlayback();
+      }
+    }
+
+    ambientVideos.forEach((video) => {
+      video.muted = true;
+      video.addEventListener("timeupdate", () => {
+        if (video.dataset.inView === "true" && video.currentTime >= Number(video.dataset.clipEnd)) {
+          video.currentTime = Number(video.dataset.clipStart || "0");
+        }
+      });
+      video.addEventListener("error", () => {
+        console.error("An ambient video failed to load:", video.currentSrc || video.src);
+      }, { once: true });
+    });
+
+    if ("IntersectionObserver" in window) {
+      const videoObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          const video = entry.target;
+          video.dataset.inView = String(entry.isIntersecting);
+          if (entry.isIntersecting) playAmbientVideo(video);
+          else video.pause();
+        });
+      }, { rootMargin: "150px 0px" });
+
+      ambientVideos.forEach((video) => videoObserver.observe(video));
+    } else {
+      ambientVideos.forEach((video) => {
+        video.dataset.inView = "true";
+        playAmbientVideo(video);
+      });
+    }
+
+    reducedMotion.addEventListener("change", (event) => {
+      ambientVideos.forEach((video) => {
+        if (event.matches) video.pause();
+        else if (video.dataset.inView === "true") playAmbientVideo(video);
+      });
+    });
+  }
+
   const newsletterForm = document.getElementById("newsletterForm");
   if (newsletterForm) {
     newsletterForm.addEventListener("submit", (event) => {

@@ -25,11 +25,12 @@
 }
 html {
   scroll-behavior: smooth;
+  background: #000;
 }
 body {
   margin: 0;
   color: var(--ink);
-  background: var(--cream);
+  background: #000;
   font-family: var(--sans);
   font-size: 16px;
   line-height: 1.7;
@@ -226,6 +227,9 @@ input {
   opacity: 1;
   z-index: 1;
 }
+.hero-slide-video .hero-image {
+  display: none;
+}
 .hero-video,
 .hero-image {
   position: absolute;
@@ -239,6 +243,9 @@ input {
   background-position: center;
 }
 .hero-slide.is-active .hero-image {
+  animation: heroZoom 9s ease-out both;
+}
+.hero-slide.is-active .hero-video {
   animation: heroZoom 9s ease-out both;
 }
 .hero-overlay {

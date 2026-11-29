@@ -36,22 +36,22 @@
       title: "An Evening in Good Company",
       date: "Sample archive · 2026",
       description: "A placeholder for photographs from a past ZULEX gathering.",
-      image: "images/events-dining.jpg",
-      alt: "Guests gathered around a table at ZULEX Lounge & Club"
+      video: "images/zulex-look-back.mp4",
+      alt: "A look back at a ZULEX gathering"
     },
     {
       title: "Gathered Around the Table",
       date: "Sample archive · 2026",
       description: "Replace this caption with a confirmed event memory.",
-      image: "images/events-crowd.jpg",
-      alt: "Guests enjoying a live event at ZULEX Lounge & Club"
+      video: "images/zulex-look-back.mp4",
+      alt: "A look back at a ZULEX gathering"
     },
     {
       title: "A Night of Live Sound",
       date: "Sample archive · 2026",
       description: "Illustrative past-event content; not a confirmed ZULEX event.",
-      image: "images/events-performance.jpg",
-      alt: "Live performer on stage at ZULEX Lounge & Club"
+      video: "images/zulex-look-back.mp4",
+      alt: "A look back at a ZULEX live event"
     }
   ];
 
@@ -177,11 +177,23 @@
   function createPastCard(event) {
     const article = makeElement("article", "past-card reveal is-visible");
     const imageWrap = makeElement("div", "past-card-image");
-    const image = makeElement("img");
-    image.src = event.image;
-    image.alt = event.alt;
-    image.loading = "lazy";
-    imageWrap.appendChild(image);
+    if (event.video) {
+      const video = makeElement("video");
+      video.src = event.video;
+      video.autoplay = true;
+      video.muted = true;
+      video.loop = true;
+      video.playsInline = true;
+      video.preload = "metadata";
+      video.setAttribute("aria-label", event.alt);
+      imageWrap.appendChild(video);
+    } else {
+      const image = makeElement("img");
+      image.src = event.image;
+      image.alt = event.alt;
+      image.loading = "lazy";
+      imageWrap.appendChild(image);
+    }
     const copy = makeElement("div", "past-card-copy");
     copy.append(
       makeElement("p", "", event.date),

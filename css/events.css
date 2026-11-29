@@ -92,8 +92,10 @@
 .events-page .past-event-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .events-page .past-card { background: var(--white); }
 .events-page .past-card-image { height: 280px; overflow: hidden; }
-.events-page .past-card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
-.events-page .past-card:hover img { transform: scale(1.04); }
+.events-page .past-card-image img,
+.events-page .past-card-image video { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.events-page .past-card:hover img,
+.events-page .past-card:hover video { transform: scale(1.04); }
 .events-page .past-card-copy { padding: 20px 21px 23px; }
 .events-page .past-card-copy p { margin: 0 0 7px; color: var(--dark-gold); font-size: 8px; letter-spacing: .16em; text-transform: uppercase; }
 .events-page .past-card-copy h3 { margin: 0 0 8px; font-family: var(--serif); font-size: 24px; font-weight: 500; }
