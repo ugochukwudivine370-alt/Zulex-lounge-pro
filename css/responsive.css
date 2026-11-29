@@ -4,7 +4,7 @@
   }
   .nav-shell {
     width: calc(100% - 48px);
-    grid-template-columns: 140px minmax(0, 1fr) 150px auto;
+    grid-template-columns: 140px minmax(0, 1fr) 150px auto auto;
   }
   .theme-toggle-label {
     display: none;
@@ -51,7 +51,7 @@
   .nav-shell {
     height: 76px;
     width: calc(100% - 40px);
-    grid-template-columns: minmax(0, 1fr) auto auto;
+    grid-template-columns: minmax(0, 1fr) auto auto auto;
   }
   .brand span {
     font-size: 27px;
@@ -234,6 +234,18 @@
   }
   .footer-main {
     grid-template-columns: 40% 20% 20% 20%;
+  }
+}
+
+@media (min-width: 1101px) and (max-width: 1240px) {
+  .nav-shell {
+    grid-template-columns: 150px minmax(0, 1fr) 150px auto auto;
+  }
+  .desktop-nav {
+    gap: 14px;
+  }
+  .theme-toggle-label {
+    display: none;
   }
 }
 

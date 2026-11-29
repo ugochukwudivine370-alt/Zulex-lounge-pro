@@ -2,6 +2,106 @@
   const header = document.getElementById("siteHeader");
   const menuToggle = document.querySelector(".menu-toggle");
   const mobileMenu = document.getElementById("mobileMenu");
+  const searchToggle = document.querySelector(".site-search-toggle");
+  const searchPanel = document.getElementById("siteSearch");
+  const searchInput = document.getElementById("siteSearchInput");
+  const searchStatus = document.getElementById("siteSearchStatus");
+  const searchResults = document.getElementById("siteSearchResults");
+
+  const searchablePages = [
+    { label: "Home", href: "index.html", keywords: ["welcome", "homepage"] },
+    { label: "About", href: "about.html", keywords: ["story", "our story", "about us"] },
+    { label: "Menu", href: "menu.html", keywords: ["restaurant", "food", "dining"] },
+    { label: "Experiences", href: "experiences.html", keywords: ["experience", "lounge"] },
+    { label: "Events", href: "events.html", keywords: ["event", "what's on", "private events", "entertainment", "club"] },
+    { label: "Gallery", href: "gallery.html", keywords: ["photos", "pictures", "images"] },
+    { label: "Contact", href: "contact.html", keywords: ["contact us", "location", "directions"] }
+  ];
+
+  if (searchToggle && searchPanel && searchInput && searchStatus && searchResults) {
+    function findPages(query) {
+      const normalizedQuery = query.trim().toLocaleLowerCase();
+      if (!normalizedQuery) return [];
+
+      return searchablePages.filter((page) =>
+        [page.label, ...page.keywords].some((term) => {
+          const normalizedTerm = term.toLocaleLowerCase();
+          return normalizedTerm.includes(normalizedQuery) || normalizedQuery.includes(normalizedTerm);
+        })
+      );
+    }
+
+    function updateSearchResults() {
+      const query = searchInput.value.trim();
+      const matches = findPages(query);
+      searchResults.replaceChildren();
+
+      if (!query) {
+        searchStatus.textContent = "Type a page name or keyword.";
+        return matches;
+      }
+
+      if (!matches.length) {
+        searchStatus.textContent = `No pages found for "${query}".`;
+        return matches;
+      }
+
+      searchStatus.textContent = `${matches.length} ${matches.length === 1 ? "page" : "pages"} found.`;
+      matches.forEach((page) => {
+        const link = document.createElement("a");
+        link.className = "site-search-result";
+        link.href = page.href;
+        link.textContent = page.label;
+        searchResults.append(link);
+      });
+
+      return matches;
+    }
+
+    searchToggle.addEventListener("click", () => {
+      const open = searchPanel.hidden;
+      searchPanel.hidden = !open;
+      searchToggle.setAttribute("aria-expanded", String(open));
+      if (open) {
+        searchInput.focus();
+        updateSearchResults();
+      }
+    });
+
+    searchInput.addEventListener("input", updateSearchResults);
+    searchInput.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        searchPanel.hidden = true;
+        searchToggle.setAttribute("aria-expanded", "false");
+        searchToggle.focus();
+      }
+    });
+
+    searchPanel.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const query = searchInput.value.trim();
+      const matches = updateSearchResults();
+      if (!query) {
+        searchStatus.textContent = "Enter a page name or keyword to search.";
+        searchInput.focus();
+        return;
+      }
+      if (!matches.length) return;
+
+      const normalizedQuery = query.toLocaleLowerCase();
+      const exactMatch = matches.find((page) =>
+        [page.label, ...page.keywords].some((term) => term.toLocaleLowerCase() === normalizedQuery)
+      );
+      window.location.href = (exactMatch || matches[0]).href;
+    });
+
+    document.addEventListener("click", (event) => {
+      if (!searchPanel.hidden && !searchPanel.contains(event.target) && !searchToggle.contains(event.target)) {
+        searchPanel.hidden = true;
+        searchToggle.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
 
   function updateHeader() {
     if (!header) return;

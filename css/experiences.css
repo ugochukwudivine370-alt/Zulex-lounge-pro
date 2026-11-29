@@ -996,7 +996,7 @@ body.experience-lightbox-open {
     gap: 12px;
   }
   .experiences-page .nav-shell {
-    grid-template-columns: 125px 1fr 155px;
+    grid-template-columns: 125px minmax(0, 1fr) 155px auto auto;
   }
   .experiences-page .signature-card {
     height: 420px;
@@ -1025,7 +1025,7 @@ body.experience-lightbox-open {
     display: none;
   }
   .experiences-page .nav-shell {
-    grid-template-columns: 1fr auto;
+    grid-template-columns: minmax(0, 1fr) auto auto auto;
   }
   .experiences-page .experiences-hero {
     min-height: 690px;

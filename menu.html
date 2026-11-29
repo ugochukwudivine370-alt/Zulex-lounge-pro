@@ -53,10 +53,22 @@
         <span class="theme-toggle-icon" aria-hidden="true">☾</span>
         <span class="theme-toggle-label">Dark mode</span>
       </button>
+      <button class="site-search-toggle" type="button" aria-label="Search pages" aria-expanded="false" aria-controls="siteSearch">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"></circle><path d="m15.5 15.5 5 5"></path></svg>
+      </button>
       <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
         <span></span><span></span>
       </button>
     </div>
+    <form class="site-search-panel" id="siteSearch" role="search" hidden>
+      <label class="site-search-label" for="siteSearchInput">Search ZULEX pages</label>
+      <div class="site-search-input-row">
+        <input id="siteSearchInput" type="search" name="q" placeholder="Try events, menu, or gallery" autocomplete="off">
+        <button type="submit">Search</button>
+      </div>
+      <p class="site-search-status" id="siteSearchStatus" role="status" aria-live="polite">Type a page name or keyword.</p>
+      <div class="site-search-results" id="siteSearchResults"></div>
+    </form>
   </header>
 
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
