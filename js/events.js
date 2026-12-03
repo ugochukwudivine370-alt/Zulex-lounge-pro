@@ -31,32 +31,7 @@
     }
   ];
 
-  const pastEvents = [
-    {
-      title: "An Evening in Good Company",
-      date: "Sample archive · 2026",
-      description: "A placeholder for photographs from a past ZULEX gathering.",
-      video: "images/zulex-look-back.mp4",
-      alt: "A look back at a ZULEX gathering"
-    },
-    {
-      title: "Gathered Around the Table",
-      date: "Sample archive · 2026",
-      description: "Replace this caption with a confirmed event memory.",
-      video: "images/zulex-look-back.mp4",
-      alt: "A look back at a ZULEX gathering"
-    },
-    {
-      title: "A Night of Live Sound",
-      date: "Sample archive · 2026",
-      description: "Illustrative past-event content; not a confirmed ZULEX event.",
-      video: "images/zulex-look-back.mp4",
-      alt: "A look back at a ZULEX live event"
-    }
-  ];
-
   const eventGrid = document.getElementById("upcomingEventGrid");
-  const pastEventGrid = document.getElementById("pastEventGrid");
   const filterButtons = Array.from(document.querySelectorAll("[data-event-filter]"));
   const resultCount = document.getElementById("eventsResultsCount");
 
@@ -172,42 +147,6 @@
 
   function displayEvents() {
     renderEvents(loadEvents());
-  }
-
-  function createPastCard(event) {
-    const article = makeElement("article", "past-card reveal is-visible");
-    const imageWrap = makeElement("div", "past-card-image");
-    if (event.video) {
-      const video = makeElement("video");
-      video.src = event.video;
-      video.autoplay = true;
-      video.muted = true;
-      video.loop = true;
-      video.playsInline = true;
-      video.preload = "metadata";
-      video.setAttribute("aria-label", event.alt);
-      imageWrap.appendChild(video);
-    } else {
-      const image = makeElement("img");
-      image.src = event.image;
-      image.alt = event.alt;
-      image.loading = "lazy";
-      imageWrap.appendChild(image);
-    }
-    const copy = makeElement("div", "past-card-copy");
-    copy.append(
-      makeElement("p", "", event.date),
-      makeElement("h3", "", event.title),
-      makeElement("span", "", event.description)
-    );
-    article.append(imageWrap, copy);
-    return article;
-  }
-
-  function renderPastEvents() {
-    const fragment = document.createDocumentFragment();
-    pastEvents.forEach((event) => fragment.appendChild(createPastCard(event)));
-    pastEventGrid.replaceChildren(fragment);
   }
 
   function updateEventFilter(filter, animate) {
@@ -534,7 +473,6 @@
 
   renderFeaturedEvent();
   displayEvents();
-  renderPastEvents();
 
   function openRequestedEventFromHash() {
     const requestedEventId = decodeURIComponent(window.location.hash.slice(1));

@@ -112,20 +112,27 @@
   window.addEventListener("scroll", updateHeader, { passive: true });
 
   if (menuToggle && mobileMenu) {
-    menuToggle.addEventListener("click", () => {
-      const open = menuToggle.classList.toggle("active");
+    function setMobileMenuOpen(open) {
+      menuToggle.classList.toggle("active", open);
       mobileMenu.classList.toggle("active", open);
       menuToggle.setAttribute("aria-expanded", String(open));
       mobileMenu.setAttribute("aria-hidden", String(!open));
       document.body.classList.toggle("menu-open", open);
+    }
+
+    menuToggle.addEventListener("click", () => {
+      setMobileMenuOpen(!mobileMenu.classList.contains("active"));
     });
 
     mobileMenu.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        menuToggle.classList.remove("active");
-        mobileMenu.classList.remove("active");
-        document.body.classList.remove("menu-open");
-      });
+      link.addEventListener("click", () => setMobileMenuOpen(false));
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && mobileMenu.classList.contains("active")) {
+        setMobileMenuOpen(false);
+        menuToggle.focus();
+      }
     });
   }
 
@@ -250,13 +257,13 @@
         [
           "Hello ZULEX Club & Lounge,",
           "",
-          "I would like to receive ZULEX news and updates.",
+          "I would like to ask about receiving ZULEX news and updates.",
           `Email: ${email}`,
           "",
           "Thank you."
         ].join("\n"),
         message,
-        "newsletter signup request"
+        "updates request"
       );
     });
   }

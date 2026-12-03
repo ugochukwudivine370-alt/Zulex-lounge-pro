@@ -1,44 +1,13 @@
 (function () {
-  const pricePlaceholder = "Price to be confirmed";
-  const foodItems = [
-    { name: "Charred Garden Vegetables", category: "starters", description: "Market vegetables, whipped ricotta, lemon herb oil.", image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=82", featured: true },
-    { name: "Crisp Potato Rosti", category: "starters", description: "Golden potato, cultured cream, garden chives.", image: "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=600&q=82" },
-    { name: "Roast Chicken Supreme", category: "mains", description: "Herb-brined chicken, seasonal greens, pan jus.", image: "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=600&q=82", featured: true },
-    { name: "Wild Mushroom Risotto", category: "mains", description: "Slow-stirred rice, woodland mushrooms, aged cheese.", image: "https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=600&q=82" },
-    { name: "Ember-Roasted Aubergine", category: "grills", description: "Smoky aubergine, pomegranate, tahini and herbs.", image: "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=600&q=82" },
-    { name: "Wood-Grilled Beef", category: "grills", description: "Open-fire grilled cut, roasted shallot, green peppercorn.", image: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=82", featured: true },
-    { name: "Citrus-Cured Sea Bass", category: "seafood", description: "Sea bass, fennel, citrus dressing, dill.", image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=600&q=82" },
-    { name: "Pan-Seared Salmon", category: "seafood", description: "Salmon fillet, crushed peas, spring onion butter.", image: "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=600&q=82", featured: true },
-    { name: "Silk Ribbon Pasta", category: "pasta", description: "Hand-cut ribbons, slow tomato, basil and parmesan.", image: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=600&q=82" },
-    { name: "Lemon & Herb Tagliatelle", category: "pasta", description: "Fresh pasta, lemon zest, soft herbs, pecorino.", image: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=82" },
-    { name: "Dark Chocolate Crémeux", category: "desserts", description: "Cacao crémeux, toasted hazelnut, seasonal berries.", image: "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=600&q=82", featured: true },
-    { name: "Vanilla Poached Pear", category: "desserts", description: "Vanilla pear, oat crumble, gently spiced syrup.", image: "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=82" }
-  ];
-
-  const signatureDrinks = [
-    { name: "Citrus Garden", description: "Mandarin, lime, garden mint and a bright sparkling finish.", image: "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=85" },
-    { name: "Pear & Rosemary", description: "Ripe pear, rosemary cordial and fresh lemon.", image: "https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=800&q=85" },
-    { name: "Ginger Yuzu Fizz", description: "Yuzu citrus, gentle ginger, soda and a twist of lime.", image: "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?auto=format&fit=crop&w=800&q=85" },
-    { name: "Berry & Sage", description: "Seasonal berries, fragrant sage and crushed ice.", image: "https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=800&q=85" }
-  ];
-
-  const freshBeverages = [
-    { id: "fresh-juices", title: "Fresh juices", description: "Pressed fresh and served chilled.", items: ["Orange & ginger", "Apple & cucumber", "Pineapple & lime", "Carrot & citrus"], image: "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=82" },
-    { id: "smoothies", title: "Smoothies", description: "Blended to order with fruit and simple ingredients.", items: ["Mango & passion fruit", "Berry & banana", "Green garden blend", "Peach & oat"], image: "https://images.unsplash.com/photo-1505252585461-04db1eb84625?auto=format&fit=crop&w=800&q=82" },
-    { id: "mocktails", title: "Mocktails", description: "Zero-proof favourites, mixed fresh.", items: ["Cucumber cooler", "Ruby citrus spritz", "Ginger & hibiscus", "Pineapple garden"], image: "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=82" },
-    { id: "soft-drinks", title: "Soft drinks", description: "A familiar refreshment, served chilled.", items: ["Sparkling water", "Still water", "Cola", "Lemonade"], image: "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=82" }
-  ];
-
-  const hotBeverages = [
-    { id: "coffee", title: "Coffee", items: ["Espresso", "Americano", "Flat white", "Cappuccino"] },
-    { id: "tea", title: "Tea", items: ["English breakfast", "Earl grey", "Fresh mint", "Chamomile"] },
-    { id: "hot-chocolate", title: "Hot chocolate", items: ["Classic chocolate", "Dark chocolate", "Vanilla chocolate"] }
-  ];
+  const foodItems = [];
+  const signatureDrinks = [];
+  const freshBeverages = [];
+  const hotBeverages = [];
 
   function makePrice() {
     const price = document.createElement("span");
     price.className = "dish-price";
-    price.textContent = pricePlaceholder;
+    price.textContent = "";
     return price;
   }
 
